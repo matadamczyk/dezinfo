@@ -6,16 +6,18 @@ backend_dir = Path(__file__).resolve().parent
 if str(backend_dir) not in sys.path:
     sys.path.insert(0, str(backend_dir))
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from src.classifier import analyze_style, get_model_and_tokenizer
 from src.graph_rag import verify_and_rewrite, get_knowledge_base
+from src.history_db import init_db, save_analysis, list_analyses, delete_analysis
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     try:
+        init_db()
         get_model_and_tokenizer()
         get_knowledge_base()
     except Exception:
@@ -90,11 +92,48 @@ class AnalyzeResponse(BaseModel):
     neutralized_text: str | None = None
     subgraph_edges: list[list[str]] | None = None
     sources: list[SourceModel] | None = None
+    history_id: int | None = None
+    created_at: str | None = None
+
+
+class HistoryEntryModel(BaseModel):
+    id: int
+    created_at: str
+    original_text: str
+    verdict: str
+    toxicity_score: float
+    is_toxic: bool
+    response: AnalyzeResponse
 
 
 @app.get("/health")
 def health_check():
     return {"status": "ok"}
+
+
+@app.get("/api/history", response_model=list[HistoryEntryModel])
+def get_history(limit: int = Query(default=30, ge=1, le=200)):
+    try:
+        return list_analyses(limit=limit)
+    except Exception as exc:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Błąd podczas odczytu historii analiz: {str(exc)}",
+        )
+
+
+@app.delete("/api/history/{analysis_id}")
+def remove_history_item(analysis_id: int):
+    try:
+        deleted = delete_analysis(analysis_id)
+    except Exception as exc:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Błąd podczas usuwania wpisu z historii: {str(exc)}",
+        )
+    if not deleted:
+        raise HTTPException(status_code=404, detail=f"Nie znaleziono analizy o ID {analysis_id}.")
+    return {"deleted": True, "id": analysis_id}
 
 
 @app.post("/api/analyze", response_model=AnalyzeResponse)
@@ -122,7 +161,7 @@ def analyze_tweet(payload: AnalyzeRequest):
             "is_toxic": style_res["is_toxic"],
         }
 
-        return {
+        response_payload = {
             "style": style_data,
             "fact_check": fact_check_data,
             "original_text": payload.text,
@@ -137,6 +176,15 @@ def analyze_tweet(payload: AnalyzeRequest):
             "subgraph_edges": subgraph_edges,
             "sources": sources,
         }
+
+        try:
+            history_id, created_at = save_analysis(payload.text, response_payload)
+            response_payload["history_id"] = history_id
+            response_payload["created_at"] = created_at
+        except Exception:
+            pass
+
+        return response_payload
     except Exception as exc:
         raise HTTPException(
             status_code=500,
