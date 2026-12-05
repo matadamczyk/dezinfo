@@ -250,5 +250,5 @@ backend/models/**/*.pth
 # Runtime persistence (ChromaDB, SQLite history, NetworkX GraphML)
 data/chroma_db/
 data/history.db
-data/history.db-journal
+data/history.db-*
 data/knowledge_graph.graphml
