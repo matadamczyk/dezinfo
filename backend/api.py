@@ -1,3 +1,4 @@
+import logging
 import sys
 from pathlib import Path
 from contextlib import asynccontextmanager
@@ -9,8 +10,7 @@ if str(backend_dir) not in sys.path:
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
-from src.classifier import analyze_style, get_model_and_tokenizer
-from src.graph_rag import verify_and_rewrite, get_knowledge_base
+from src.graph_rag import verify_and_rewrite, load_knowledge_index
 from src.history_db import init_db, save_analysis, list_analyses, delete_analysis
 
 
@@ -18,10 +18,9 @@ from src.history_db import init_db, save_analysis, list_analyses, delete_analysi
 async def lifespan(app: FastAPI):
     try:
         init_db()
-        get_model_and_tokenizer()
-        get_knowledge_base()
+        load_knowledge_index()
     except Exception:
-        pass
+        logging.getLogger(__name__).exception("Nie udało się przygotować bazy wiedzy lub historii.")
     yield
 
 
@@ -139,6 +138,8 @@ def remove_history_item(analysis_id: int):
 @app.post("/api/analyze", response_model=AnalyzeResponse)
 def analyze_tweet(payload: AnalyzeRequest):
     try:
+        from src.classifier import analyze_style
+
         style_res = analyze_style(payload.text)
         rag_res = verify_and_rewrite(payload.text)
 

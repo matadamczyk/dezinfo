@@ -1,198 +1,842 @@
 [
   {
-    "quote": "Potępiam wszystkie próby oszustw finansowych w Internecie. Nie mam gdzie zgłosić takich postów ani treści, bo Pan Prezydent zawetował ustawę o bezpiecznym internecie. Nawet po usunięciu strony przez dostawcę usługi treści oszukańcze będą się rozchodzić.",
-    "author": "Dariusz Standerski",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/gdzie-mozna-zglosic-oszustwo-wyjasniamy-wiceministrowi-cyfryzacji/",
-    "summary": "Wiceminister stwierdził, że nie ma gdzie zgłosić fałszywych treści po wecie Karola Nawrockiego. Wyjaśniamy, gdzie można zgłosić oszustwo."
+    "quote": "Jeżeli chodzi o bezrobocie, to jest jakby świetna okazja, żeby środowisko Platformy Obywatelskiej milczało w tej sprawie, bo oddali nam bezrobocie na poziomie ponad 10 proc., a dzisiaj próbują nas pouczać jak walczyć z bezrobociem na poziomie 3 proc.",
+    "author": "Waldemar Buda",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-zmieniala-sie-stopa-bezrobocia-za-rzadow-prawa-i-sprawiedliwosci/",
+    "summary": "Jeżeli chodzi o bezrobocie, to jest jakby świetna okazja, żeby środowisko Platformy Obywatelskiej milczało w tej sprawie, bo oddali nam bezrobocie na poziomie ponad 10 proc., a dzisiaj próbują nas pouczać jak walczyć z bezrobociem na poziomie 3 proc. Ocena Demagoga: MANIPULACJA."
   },
   {
-    "quote": "Ustawa zawiera rozwiązania nieproporcjonalne względem chronionych wartości. Przewidziano możliwość wpisania całej domeny do rejestru blokad. Z powodu pojedynczego nielegalnego komentarza zablokowany zostanie cały serwis informacyjny, publicystyczny czy edukacyjny , co stanowi rażące naruszenie konstytucyjnej zasady proporcjonalności wyrażonej w art. 31 ust. 3.",
-    "author": "Karol Nawrocki",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/weto-prezydenta-w-sprawie-dsa-czy-ustawa-pozwalala-na-blokowanie-calych-domen/",
-    "summary": "Sprawdzamy wypowiedź Karola Nawrockiego, że ustawa wdrażająca DSA pozwalała na blokowanie całych domen przez pojedynczy komentarz."
+    "quote": "Ze statystyk opublikowanych przez Komendę Główną Policji wynika, że z roku na rok rośnie liczba wypadków ze skutkiem śmiertelnym. W ubiegłym roku miało miejsce ponad 30 tys. wypadków, w których zginęło prawie 3 tys. osób. W tym czasie zginęło 793 pieszych. 70% zdarzeń miała miejsce z winy kierowców. Połowa tych wypadków wydarzyła się na przejściu na pieszych, w wyniku czego na pasach zginęły 234 osoby.",
+    "author": "Paulina Matysiak",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-osob-zginelo-w-wypadkach-drogowych-w-2019-roku/",
+    "summary": "Ze statystyk opublikowanych przez Komendę Główną Policji wynika, że z roku na rok rośnie liczba wypadków ze skutkiem śmiertelnym. W ubiegłym roku miało miejsce ponad 30 tys. wypadków, w których zginęło prawie 3 tys. osób. W tym czasie zginęło 793 pieszych. 70% zdarzeń miała miejsce z winy kierowców. Połowa tych wypadków wydarzyła się na przejściu na pieszych, w wyniku czego na pasach zginęły 234 osoby. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Hasło na kolejne wybory od młodych: byle nie Tusk. Brawo. Polska się budzi [ zdjęcie ].",
-    "author": "Grzegorz Maćkowiak",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/mlodzi-z-haslem-byle-nie-tusk-obraz-jest-wygenerowany-przez-ai/",
-    "summary": "Sprawdzamy wypowiedź Grzegorza Maćkowiaka, który opublikował grafikę rzekomo przedstawiającą młodych ludzi z hasłem: \"Byle nie Tusk\"."
+    "quote": "Stowarzyszenie Themis to kilkuset sędziów.",
+    "author": "Borys Budka",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/ilu-sedziow-jest-czlonkami-stowarzyszen-zawodowych-sedziow-2/",
+    "summary": "Stowarzyszenie Themis to kilkuset sędziów. Ocena Demagoga: FAŁSZ."
   },
   {
-    "quote": "Konflikt między Rosją a Ukrainą trwa od 2014 roku i nawet jeżeli były podpisywane jakieś porozumienia, Mińsk I, Mińsk II, w ’14, ’15 roku, to obydwie strony łamały te porozumienia […]. Obydwie te strony, mimo zawartych porozumień, prowadziły działania partyzanckie, zaczepne, prowadzące do rozszerzenia konfliktu .",
-    "author": "Ewa Zajączkowska-Hernik",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/ukraina-dazyla-do-rozszerzenia-konfliktu-zajaczkowska-hernik-powtarza-prokremlowskie-tezy-o-wojnie/",
-    "summary": "Ewa Zajączkowska-Hernik w Kanale Zero stwierdziła, że zarówno Rosja, jak i Ukraina dążyły do wojny. Sprawdzamy te tezy."
+    "quote": "Jeśli chodzi o deficyt budżetowy jesteśmy w tej chwili ósmym krajem od końca jeśli chodzi o Unię Europejską. Dwanaście krajów Unii Europejskiej ma już nadwyżkę budżetową, jeden kraj ma równowagę.",
+    "author": "Katarzyna Lubnauer",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-krajow-ma-nadwyzke-budzetowa/",
+    "summary": "Jeśli chodzi o deficyt budżetowy jesteśmy w tej chwili ósmym krajem od końca jeśli chodzi o Unię Europejską. Dwanaście krajów Unii Europejskiej ma już nadwyżkę budżetową, jeden kraj ma równowagę. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "JSW zwalnia 4400 górników. Prace przejmuje ukraińska spółka z kopalniami w Donbasie!",
-    "author": "Paweł Usiądek",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/4400-gornikow-bez-pracy-przez-ukrainska-spolke-przyczyna-zwolnien-jest-inna/",
-    "summary": "Jastrzębska Spółka Węglowa zwalnia górników, a na ich miejsce wchodzą pracownicy ukraińskiej spółki? Fakty są inne."
+    "quote": "Odbieram nagrodę „Lidera Miasta Przyszłości”.",
+    "author": "Arkadiusz Wiśniewski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/arkadiusz-wisniewski-o-nagrodzie-lider-miasta-przyszlosci/",
+    "summary": "Odbieram nagrodę „Lidera Miasta Przyszłości”. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "No proszę. Prawica maszeruje! [ zrzut ekranu ]",
-    "author": "Andrzej Zapałowski",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/napastnik-z-krakowa-na-lewicowym-marszu-to-inna-osoba/",
-    "summary": "Sprawdzamy wypowiedź Andrzeja Zapałowskiego, który twierdził, że napastnik z Krakowa to ta sama osoba, która wzięła udział w proteście."
+    "quote": "Pana partia [Platforma Obywatelska] buduje gazoport od 8 lat.",
+    "author": "Andrzej Duda",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/budowa-terminalu-lng-w-swinoujsciu-fact-check-andrzeja-dudy/",
+    "summary": "Pana partia [Platforma Obywatelska] buduje gazoport od 8 lat. Ocena Demagoga: MANIPULACJA."
   },
   {
-    "quote": "W Warszawie policja ogłosiła właśnie najwyższy stopień alarmowy i funkcjonariusze są pilnie ściągani do służby.",
-    "author": "Marek Jakubiak",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/najwyzszy-stopien-alarmowy-w-warszawie-policja-dementuje/",
-    "summary": "Policja dementuje doniesienia, według których Warszawie ogłoszono najwyższy stopień alarmowy. Zdementowała je także rzeczniczka MSWiA."
+    "quote": "W Polsce zróżnicowanie płac kobiet i mężczyzn jest niższe niż w krajach europejskich.",
+    "author": "Mateusz Morawiecki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-w-polsce-zroznicowanie-plac-kobiet-i-mezczyzn-jest-nizsze-niz-w-europie/",
+    "summary": "W Polsce zróżnicowanie płac kobiet i mężczyzn jest niższe niż w krajach europejskich. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Noże można odebrać, bo to wynika z przepisów Ministerstwa Spraw Wewnętrznych i Administracji . Natomiast jeżeli uczeń ma przedmiot, który może być użyty za niebezpieczny, dyrektor, nauczyciel takiej możliwości nie ma. My to próbowaliśmy zmienić w przepisach w ustawie o prawach i obowiązkach ucznia, ta ustawa została zawetowana, ale to jest jeden z tych przepisów, który wróci, bo nóż nie jest jedynym narzędziem, które może być niebezpieczne.",
-    "author": "Barbara Nowacka",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/czy-nauczyciel-moze-odebrac-uczniowi-noz-falsz-nowackiej/",
-    "summary": "Barbara Nowacka wypowiedziała się o zawetowanej ustawie. Błędnie opisała obecny stan prawny i powołała się na nieistniejące przepisy."
+    "quote": "Taki szczególnie zły był rok 2011, kiedy od północy do południa zlikwidowano pułk w Suwałkach, zlikwidowano dywizję z siedzibą w Legionowie, zlikwidowano brygadę z siedzibą w Lublinie, zlikwidowano batalion z siedzibą w Siedlcach. To były efekty rządów koalicji PO-PSL.",
+    "author": "Mariusz Błaszczak",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jakie-jednostki-wojskowe-zostaly-zlikwidowane-w-2011-roku/",
+    "summary": "Taki szczególnie zły był rok 2011, kiedy od północy do południa zlikwidowano pułk w Suwałkach, zlikwidowano dywizję z siedzibą w Legionowie, zlikwidowano brygadę z siedzibą w Lublinie, zlikwidowano batalion z siedzibą w Siedlcach. To były efekty rządów koalicji PO-PSL. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Przypominam, że wśród nieszczepionych dzieci liczba przypadków autyzmu jest znikoma w porównaniu do tych szczepionych.",
+    "quote": "Dziś, proszę państwa, udało nam się zgromadzić w polskich rękach większość sektora bankowego.",
+    "author": "Andrzej Duda",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-sektora-bankowego-jest-w-polskich-rekach/",
+    "summary": "Dziś, proszę państwa, udało nam się zgromadzić w polskich rękach większość sektora bankowego. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "[Bartłomiej Sienkiewicz] Tworzył UOP, tworzył Instytut Studiów Wschodnich, teraz jest szefem Ministerstwa Spraw Wewnętrznych.",
+    "author": "Janusz Palikot",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/historia-polityczna-bartlomieja-sienkiewicza-fact-check-janusza-palikota/",
+    "summary": "[Bartłomiej Sienkiewicz] Tworzył UOP, tworzył Instytut Studiów Wschodnich, teraz jest szefem Ministerstwa Spraw Wewnętrznych. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Cieszę się bardzo, kiedy czytam te dane, że ok. 40 proc. Polaków chce mieć trójkę lub więcej dzieci. 98 proc. Polaków w ogóle chce mieć dzieci. To jest bardzo dużo.",
+    "author": "Mateusz Morawiecki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-wielu-polakow-chcialoby-miec-co-najmniej-trojke-dzieci/",
+    "summary": "Cieszę się bardzo, kiedy czytam te dane, że ok. 40 proc. Polaków chce mieć trójkę lub więcej dzieci. 98 proc. Polaków w ogóle chce mieć dzieci. To jest bardzo dużo. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Weźmy tylko kwestię, chociażby tego dwutlenku węgla z przemysłu i z wulkanów. Jeśli mamy erupcję wulkanu i jest dużo więcej tej emisji niż z całego przemysłu. Teraz mamy sygnały, że kolejny jakiś wielki, od dziesięcioleci śpiący wulkan na Syberii, nie wykluczone, że uaktywni się. Jeżeli się uaktywni, to mamy kolejną katastrofę klimatyczną. I ona nie będzie pochodziła tylko i wyłącznie z emisji dwutlenku węgla z powodu spalania tego węgla.",
+    "author": "Marek Sawicki",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/emisja-co2-z-przemyslu-mniejsza-niz-z-wulkanow-sprawdzamy/",
+    "summary": "Weźmy tylko kwestię, chociażby tego dwutlenku węgla z przemysłu i z wulkanów. Jeśli mamy erupcję wulkanu i jest dużo więcej tej emisji niż z całego przemysłu. Teraz mamy sygnały, że kolejny jakiś wielki, od dziesięcioleci śpiący wulkan na Syberii, nie wykluczone, że uaktywni się. Jeżeli się uaktywni, to mamy kolejną katastrofę klimatyczną. I ona nie będzie pochodziła tylko i wyłącznie z emisji dwutlenku węgla z powodu spalania tego węgla. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Szkolnictwo zawodowe co wynika (…) z raportu Najwyższej Izby Kontroli nie jest przystosowane do rynku pracy.",
+    "author": "Anna Zalewska",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-szkolnictwo-zawodowe-jest-przystosowane-do-rynku-pracy/",
+    "summary": "Szkolnictwo zawodowe co wynika (…) z raportu Najwyższej Izby Kontroli nie jest przystosowane do rynku pracy. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Dziś oczywiście Polska nie wstąpi do euro, bo gdyby nawet pani Szydło to powiedziała, to trzeba najpierw spełnić kryteria, trzeba dwa lata być w specjalnej strefie ERM II.",
+    "author": "Leszek Miller",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/co-trzeba-zrobic-aby-wejsc-do-strefy-euro/",
+    "summary": "Dziś oczywiście Polska nie wstąpi do euro, bo gdyby nawet pani Szydło to powiedziała, to trzeba najpierw spełnić kryteria, trzeba dwa lata być w specjalnej strefie ERM II. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Jeśli chodzi o regulamin Sejmu, on dość jasno określa głosowanie nad odwołaniem marszałka Sejmu. Ten wniosek musi być rozpatrzony od 10 do 45 dni od jego złożenia. Natomiast jeśli chodzi o wicemarszałka Sejmu to takiego cenzuru czasowego nie ma.",
+    "author": "Miłosz Motyka",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-wyglada-procedura-odwolania-wicemarszalka-sejmu/",
+    "summary": "Jeśli chodzi o regulamin Sejmu, on dość jasno określa głosowanie nad odwołaniem marszałka Sejmu. Ten wniosek musi być rozpatrzony od 10 do 45 dni od jego złożenia. Natomiast jeśli chodzi o wicemarszałka Sejmu to takiego cenzuru czasowego nie ma. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Pan Prezydent dokonuje wyboru spośród dwóch kandydatów wybranych regulaminem wewnętrznym, co do którego on także nie ma wglądu.",
+    "author": "Arkadiusz Mularczyk",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/kto-wybierza-prezesa-sn/",
+    "summary": "Pan Prezydent dokonuje wyboru spośród dwóch kandydatów wybranych regulaminem wewnętrznym, co do którego on także nie ma wglądu. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "(…) natomiast jasno komisarz ds. zdrowia i komisarz ds. rolnictwa w poniedziałek oświadczyli, i to jest w protokole z tego posiedzenia, że nie ma zgody Komisji Europejskiej na dwustronne negocjacje odstępstw od embarga z Rosją.",
+    "author": "Marek Sawicki",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/negocjacje-w-sprawie-embarga-fact-check-wypowiedzi-marka-sawickiego/",
+    "summary": "(…) natomiast jasno komisarz ds. zdrowia i komisarz ds. rolnictwa w poniedziałek oświadczyli, i to jest w protokole z tego posiedzenia, że nie ma zgody Komisji Europejskiej na dwustronne negocjacje odstępstw od embarga z Rosją. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Według statystyk 46% polskich pracowników biurowych, fizycznych, umysłowych przyznaje, że doświadcza mobbingu w miejscach pracy, ponad połowy padła też ofiarą przemocy słownej, a 14% mówi, że też przemocy fizycznej.",
+    "author": "Monika Falej",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-osob-doswiadcza-mobbingu-w-miejscach-pracy/",
+    "summary": "Według statystyk 46% polskich pracowników biurowych, fizycznych, umysłowych przyznaje, że doświadcza mobbingu w miejscach pracy, ponad połowy padła też ofiarą przemocy słownej, a 14% mówi, że też przemocy fizycznej. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Tuska nie było na Ukrainie od trzech lat.",
+    "author": "Ryszard Czarnecki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/wizyty-premiera-na-ukrainie-fact-check-slow-ryszarda-czarneckiego/",
+    "summary": "Tuska nie było na Ukrainie od trzech lat. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Temat tabu: samobójstwa wśród seniorów. Przez ostatnie 3 lata średnio samobójstwo popełniło ok. 1600 osób rocznie w wieku powyżej 60 roku życia.",
+    "author": "Anna Wojciechowska",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/przemilczany-problem-samobojstw-wsrod-seniorow-dane-sa-alarmujace/",
+    "summary": "Temat tabu: samobójstwa wśród seniorów. Przez ostatnie 3 lata średnio samobójstwo popełniło ok. 1600 osób rocznie w wieku powyżej 60 roku życia. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Już ponad 1 mln użytkowników w Korei Południowej ma dzisiaj możliwość korzystania z sieci 5G. W kilkunastu miastach Stanów Zjednoczonych również jest ta możliwość. (…) Dzisiaj sieć piątej generacji jest wprowadzana w Szwajcarii.",
+    "author": "Wanda Buk",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jakie-kraje-maja-dostep-do-sieci-5g/",
+    "summary": "Już ponad 1 mln użytkowników w Korei Południowej ma dzisiaj możliwość korzystania z sieci 5G. W kilkunastu miastach Stanów Zjednoczonych również jest ta możliwość. (…) Dzisiaj sieć piątej generacji jest wprowadzana w Szwajcarii. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Np. energetyka oparta na węglu zużywa 75 proc. rocznego zużycia wody w ogóle w Polsce.",
+    "author": "Gabriela Morawska-Stanecka",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-wody-zuzywa-rocznie-polska-energetyka-weglowa/",
+    "summary": "Np. energetyka oparta na węglu zużywa 75 proc. rocznego zużycia wody w ogóle w Polsce. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Nie żeby zgodnie z Kartą LGBT, którą zaproponował pan Rafał Trzaskowski, dzieci w szkole uczyć masturbacji, czym to jest, a nawet już w przedszkolu.",
+    "author": "Robert Gontarz",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/nauka-masturbacji-juz-dla-kilkulatkow-sprawdzamy/",
+    "summary": "Nie żeby zgodnie z Kartą LGBT, którą zaproponował pan Rafał Trzaskowski, dzieci w szkole uczyć masturbacji, czym to jest, a nawet już w przedszkolu. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Około 9-10% populacji dzieci ma problemy wymagające pomocy psychologicznej, psychiatrycznej.",
+    "author": "Katarzyna Lubnauer",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-dzieci-ma-problemy-wymagajace-pomocy-psychologicznej/",
+    "summary": "Około 9-10% populacji dzieci ma problemy wymagające pomocy psychologicznej, psychiatrycznej. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Jeżeli my robimy model zmian w sądownictwie, oparty na modelu hiszpańskim, to jak to może być, że w Hiszpanii można stosować ten model, a w Polsce nie można?",
+    "author": "Andrzej Dera",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-reforma-krs-wprowadzila-rozwiazania-takie-same-jak-w-hiszpanii/",
+    "summary": "Jeżeli my robimy model zmian w sądownictwie, oparty na modelu hiszpańskim, to jak to może być, że w Hiszpanii można stosować ten model, a w Polsce nie można? Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "My mieliśmy dwa projekty(Konstytucji) mieliśmy projekt w 2006 i w 2010.",
+    "author": "Jarosław Sellin",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/projekty-konstytucji-przygotowane-przez-prawo-i-sprawiedliwosc/",
+    "summary": "My mieliśmy dwa projekty(Konstytucji) mieliśmy projekt w 2006 i w 2010. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Data szczytu była znana w kwietniu, w lipcu doprecyzowano agendę i godziny.",
+    "author": "Grzegorz Schetyna",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/kiedy-byla-znana-data-szczytu/",
+    "summary": "Data szczytu była znana w kwietniu, w lipcu doprecyzowano agendę i godziny. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Waloryzacja rent i emerytur niestety w tym roku jest najniższa od kilka ostatnich lat, od prawie 8 lat.",
+    "author": "Władysław Kosiniak-Kamysz",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/wladyslaw-kosiniak-kamysz-o-waloryzacji-rent-i-emerytur-w-2017-roku/",
+    "summary": "Waloryzacja rent i emerytur niestety w tym roku jest najniższa od kilka ostatnich lat, od prawie 8 lat. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Trzeba otworzyć szkoły po godzinach lekcyjnych, by młodzi ludzie mogli brać udział w zajęciach rozwijających ich zainteresowania. Pieniądze na takie działania pochodziłby z „korkowego”, które dziś jest trwonione. Te 4 miliony złotych przeznaczane są na wynagrodzenia osób w jednostkach budżetowych miasta zajmujących się walką z alkoholizmem",
+    "author": "Marek Lasota",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/srodki-z-korkowego-marnowane-w-krakowie-fact-check-marka-lasoty/",
+    "summary": "Trzeba otworzyć szkoły po godzinach lekcyjnych, by młodzi ludzie mogli brać udział w zajęciach rozwijających ich zainteresowania. Pieniądze na takie działania pochodziłby z „korkowego”, które dziś jest trwonione. Te 4 miliony złotych przeznaczane są na wynagrodzenia osób w jednostkach budżetowych miasta zajmujących się walką z alkoholizmem Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Pamiętajmy, że Stany Zjednoczone wydają więcej na sprawy wojskowe czy obronne, niezależnie od tego, jak to określimy, więcej niż wszystkie pozostałe państwa NATO-wskie, a więc europejscy sojusznicy i Kanada razem wzięci. (…) w tej chwili w Unii Europejskiej, bez Wielkiej Brytanii, no nie możemy mówić, że w ramach Unii reprezentujemy jakiś większy potencjał obronny.",
+    "author": "Włodzimierz Cimoszewicz",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ktore-z-panstw-nato-wydaje-najwiecej-na-wojsko-i-obronnosc/",
+    "summary": "Pamiętajmy, że Stany Zjednoczone wydają więcej na sprawy wojskowe czy obronne, niezależnie od tego, jak to określimy, więcej niż wszystkie pozostałe państwa NATO-wskie, a więc europejscy sojusznicy i Kanada razem wzięci. (…) w tej chwili w Unii Europejskiej, bez Wielkiej Brytanii, no nie możemy mówić, że w ramach Unii reprezentujemy jakiś większy potencjał obronny. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Przecież ubóstwo wśród emerytów zostało zatrzymane tylko na chwilę. Dziś mamy dwa miliony Polaków żyjących w ubóstwie, a wśród nich wiele osób starszych. A do tego pół miliona emerytów dostaje miesięcznie mniej niż tysiąc złotych!",
+    "author": "Robert Biedroń",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-osob-zyje-w-ubostwie-a-ile-emerytow-dostaje-miesiecznie-mniej-niz-tysiac-zlotych/",
+    "summary": "Przecież ubóstwo wśród emerytów zostało zatrzymane tylko na chwilę. Dziś mamy dwa miliony Polaków żyjących w ubóstwie, a wśród nich wiele osób starszych. A do tego pół miliona emerytów dostaje miesięcznie mniej niż tysiąc złotych! Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Według rankingu, opublikowanego 4 stycznia przez „The Economist”, Polska jest 6. krajem, który najlepiej poradził sobie gospodarczo w czasie pandemii.",
+    "author": "Bartłomiej Wróblewski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-polska-gospodarka-poradzila-sobie-w-czasie-pandemii/",
+    "summary": "Według rankingu, opublikowanego 4 stycznia przez „The Economist”, Polska jest 6. krajem, który najlepiej poradził sobie gospodarczo w czasie pandemii. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Ogromnym błędem było wyzbycie się przez miasto, za prezydentury pana Grobelnego, około 11 tys. lokali komunalnych. A za prezydentury pana Jaśkowiaka wybudowanie zamiast 4 tys. mieszkań tylko ok. 250 lokali.",
+    "author": "Przemysław Hinc",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-wyglada-sytuacja-mieszkaniowa-poznania/",
+    "summary": "Ogromnym błędem było wyzbycie się przez miasto, za prezydentury pana Grobelnego, około 11 tys. lokali komunalnych. A za prezydentury pana Jaśkowiaka wybudowanie zamiast 4 tys. mieszkań tylko ok. 250 lokali. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Zaproponowaliśmy odprawy finansowe, urlopy górnicze dla pracowników dołowych (…) Zaproponowaliśmy 24-miesięczną odprawę i urlopy dla osób, które mają cztery lata do emerytury.",
+    "author": "Wojciech Kowalczyk",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/na-co-moga-liczyc-gornicy-przed-emerytura-strajknaslasku/",
+    "summary": "Zaproponowaliśmy odprawy finansowe, urlopy górnicze dla pracowników dołowych (…) Zaproponowaliśmy 24-miesięczną odprawę i urlopy dla osób, które mają cztery lata do emerytury. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "W Polsce nie możemy przeprowadzić referendum w sprawie kary śmierci z uwagi na konwencje, które nas obowiązują, bo należymy do grona krajów, które wyrzekły się stosowania kary śmierci.",
+    "author": "Michał Kamiński",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-w-polsce-nie-ma-mozliwosci-wprowadzenia-kary-smierci/",
+    "summary": "W Polsce nie możemy przeprowadzić referendum w sprawie kary śmierci z uwagi na konwencje, które nas obowiązują, bo należymy do grona krajów, które wyrzekły się stosowania kary śmierci. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Powodów (niskich wpływów z abonamentu) jest wiele, między innymi wypowiedź w 2008 roku Donalda Tuska, żeby ludzie nie płacili abonamentu. I odsyłam do wykresów przedstawianych przez KRRiT w sprawozdaniach co roku, na nich wyraźnie widać, że wpływy abonamentowe poleciały na łeb na szyję.*",
+    "author": "Elżbieta Kruk",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/co-jest-przyczyna-niskich-wplywow-z-abonamentow/",
+    "summary": "Powodów (niskich wpływów z abonamentu) jest wiele, między innymi wypowiedź w 2008 roku Donalda Tuska, żeby ludzie nie płacili abonamentu. I odsyłam do wykresów przedstawianych przez KRRiT w sprawozdaniach co roku, na nich wyraźnie widać, że wpływy abonamentowe poleciały na łeb na szyję.* Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Właśnie do Krakowa dotarły nowe mercedesy za blisko 100 mln zł.",
+    "author": "Jacek Majchrowski",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-nowych-autobusow-jest-w-krakowie/",
+    "summary": "Właśnie do Krakowa dotarły nowe mercedesy za blisko 100 mln zł. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Już dzisiaj znaczna część podatków zostaje w tych samorządach, w których mieszkają ludzie płacący te podatki. W przypadku podatku PIT to niemalże połowa podatku zostaje właśnie w tych samorządach.",
+    "author": "Jacek Sasin",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/funkcjonowanie-systemu-podatkowego-w-polsce/",
+    "summary": "Już dzisiaj znaczna część podatków zostaje w tych samorządach, w których mieszkają ludzie płacący te podatki. W przypadku podatku PIT to niemalże połowa podatku zostaje właśnie w tych samorządach. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Gwarantuję, że za 860 milionów, które w ostatnich pięciu latach wydał urzędujący prezydent (…)",
+    "author": "Magdalena Ogórek",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/wielkosc-wydatkow-kancelarii-prezydenckiej-w-latach-2010-2015/",
+    "summary": "Gwarantuję, że za 860 milionów, które w ostatnich pięciu latach wydał urzędujący prezydent (…) Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Palikot, gdy jeszcze był socjalistą i chciał, by państwo budowało fabryki, przygotował bardzo dobry pakiet ustaw antytransferowych.",
+    "author": "Anna Grodzka",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ustawy-antytransferowe-opracowane-przez-janusza-palikota/",
+    "summary": "Palikot, gdy jeszcze był socjalistą i chciał, by państwo budowało fabryki, przygotował bardzo dobry pakiet ustaw antytransferowych. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Ile powstało stacji doładowania? Z planowanych 6,5 tys. – 1200. Czyli 5 stacji na 100 tys. mieszkańców miast. Dla porównania, w takich państwach jak Holandia, to ponad 100 ładowarek na 100 tys. mieszkańców.",
+    "author": "Urszula Zielińska",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-jest-stacji-ladowania-samochodow-elektrycznych-w-polsce-i-holandii/",
+    "summary": "Ile powstało stacji doładowania? Z planowanych 6,5 tys. – 1200. Czyli 5 stacji na 100 tys. mieszkańców miast. Dla porównania, w takich państwach jak Holandia, to ponad 100 ładowarek na 100 tys. mieszkańców. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Według Międzynarodowej Organizacji Gejów i Lesbijek Polska jest najbardziej homofobicznym krajem w Europie.",
+    "author": "Joanna Scheuring-Wielgus",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-polska-jest-najbardziej-homofobicznym-krajem-w-europie/",
+    "summary": "Według Międzynarodowej Organizacji Gejów i Lesbijek Polska jest najbardziej homofobicznym krajem w Europie. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "2020: Eksport UE do USA spadł o 8,2%, zaś import o 13,2%",
+    "author": "Janusz Piechociński",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-zmienila-sie-wysokosc-obrotow-handlowych-ue-z-usa/",
+    "summary": "2020: Eksport UE do USA spadł o 8,2%, zaś import o 13,2% Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "500+ kosztuje co roku ponad 1% PKB, a liczbę osób, które wskutek tego wycofają się z rynku pracy szacuje się na 240 000 (MFW, lipiec 2017).",
+    "author": "Leszek Balcerowicz",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-kosztuje-500/",
+    "summary": "500+ kosztuje co roku ponad 1% PKB, a liczbę osób, które wskutek tego wycofają się z rynku pracy szacuje się na 240 000 (MFW, lipiec 2017). Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Już powstały centra łączące badania naukowe z gospodarką, gdzie wynalazki naukowe mają być wprowadzane do gospodarki.",
+    "author": "Sławomir Neumann",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-wynalazki-naukowe-zostana-wprowadzone-do-gospodarki/",
+    "summary": "Już powstały centra łączące badania naukowe z gospodarką, gdzie wynalazki naukowe mają być wprowadzane do gospodarki. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "W tej chwili w Krakowie mieszka około 300-400 tysięcy ludzi, którzy tutaj mieszkają, pracują, ale nie płacą podatków.",
+    "author": "Łukasz Gibała",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-osob-nie-placi-podatkow-w-krakowie-sprawdzamy-lukasza-gibale/",
+    "summary": "W tej chwili w Krakowie mieszka około 300-400 tysięcy ludzi, którzy tutaj mieszkają, pracują, ale nie płacą podatków. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Do 1961 roku religia była w szkołach i była finansowana przez budżet [państwa]. Od 1992 roku wróciła do szkół religia i jest finansowana z budżetu państwa.",
+    "author": "Marta Wcisło",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/budzetowe-finansowanie-religii-w-szkolach-analiza-slow-marty-wcislo/",
+    "summary": "Do 1961 roku religia była w szkołach i była finansowana przez budżet [państwa]. Od 1992 roku wróciła do szkół religia i jest finansowana z budżetu państwa. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Po czterech latach dyskusji z Komisją Europejską, poparcie społeczne dla reformy sądownictwa wciąż utrzymuje się na poziomie 80 proc.",
+    "author": "Mateusz Morawiecki",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-80-polakow-popiera-rzadowe-reformy-sadownictwa/",
+    "summary": "Po czterech latach dyskusji z Komisją Europejską, poparcie społeczne dla reformy sądownictwa wciąż utrzymuje się na poziomie 80 proc. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Niemcy w swojej takiej dość ślepej polityce zawierzenia Rosji uzależniły się od rosyjskiego gazu ogromnie. Rząd Prawa i Sprawiedliwości prowadził działania odwrotne. Najpierw rozpoczęcie budowy terminala przez rząd Prawa i Sprawiedliwości, w latach, zainicjowanie budowy tego terminala, 2006-2007. Potem niestety rząd PO zrezygnował z budowy gazociągu do Norwegii. Jak tylko rząd Prawa i Sprawiedliwości wrócił do władzy, rozpoczęliśmy ten projekt w roku 2016. Ukończyliśmy go w roku 2022, o czasie, mniej więcej w budżecie, i dzięki temu jesteśmy dzisiaj zupełnie niezależni od Rosji.",
+    "author": "Mateusz Morawiecki",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-to-rzad-pis-uniezaleznil-polske-od-rosyjskiego-gazu/",
+    "summary": "Niemcy w swojej takiej dość ślepej polityce zawierzenia Rosji uzależniły się od rosyjskiego gazu ogromnie. Rząd Prawa i Sprawiedliwości prowadził działania odwrotne. Najpierw rozpoczęcie budowy terminala przez rząd Prawa i Sprawiedliwości, w latach, zainicjowanie budowy tego terminala, 2006-2007. Potem niestety rząd PO zrezygnował z budowy gazociągu do Norwegii. Jak tylko rząd Prawa i Sprawiedliwości wrócił do władzy, rozpoczęliśmy ten projekt w roku 2016. Ukończyliśmy go w roku 2022, o czasie, mniej więcej w budżecie, i dzięki temu jesteśmy dzisiaj zupełnie niezależni od Rosji. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Sejm dokonując wyboru pięciu sędziów [Trybunału Konstytucyjnego] w listopadzie, bazował nie na ustawach, a bazował na Regulaminie Sejmu.",
+    "author": "Stanisław Piotrowicz",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-sejm-przy-wyborze-sedziow-bazowal-na-ustawach/",
+    "summary": "Sejm dokonując wyboru pięciu sędziów [Trybunału Konstytucyjnego] w listopadzie, bazował nie na ustawach, a bazował na Regulaminie Sejmu. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Projekt dotyczący kary śmierci to w istocie projekt Prawa i Sprawiedliwości z 2004 roku pod którym podpisał się Jarosław Kaczyński, który reprezentował w Sejmie obecny Minister Sprawiedliwości – Zbigniew Ziobro.",
+    "author": "Przemysław Wipler",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/kto-jest-pomyslodawca-projektu-dotyczacego-kary-smierci/",
+    "summary": "Projekt dotyczący kary śmierci to w istocie projekt Prawa i Sprawiedliwości z 2004 roku pod którym podpisał się Jarosław Kaczyński, który reprezentował w Sejmie obecny Minister Sprawiedliwości – Zbigniew Ziobro. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "W ‘96 roku o tym, że decyzja była słuszna [o wprowadzeniu stanu wojennego] mówiło 54% Polaków, teraz 41.",
+    "author": "Barbara Fedyszak-Radziejowska",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ocena-stanu-wojennilu-polakow-uwazalo-za-sluszne-wprowadzenie-stanu-wojennegoego-przez-polakow/",
+    "summary": "W ‘96 roku o tym, że decyzja była słuszna [o wprowadzeniu stanu wojennego] mówiło 54% Polaków, teraz 41. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Zespół Zadaniowy ds. weryfikacji artystów przesłuchiwał grajków ulicznych by dać im pozwolenie występowania na terenie Parku Kulturowego Stare Miasto.*",
+    "author": "Marek Lasota",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/artysci-uliczni-przed-komisja-w-krakowie-analiza-slow-marka-lasoty/",
+    "summary": "Zespół Zadaniowy ds. weryfikacji artystów przesłuchiwał grajków ulicznych by dać im pozwolenie występowania na terenie Parku Kulturowego Stare Miasto.* Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Udział inwestycji w PKB wynosi dziś ok. 20% a to jest niewiele, także w porównaniu z krajami naszej części Europy. Na przykład Czechy w niektórych latach dochodziły do 30% (…) Chiny osiągają 47% a niektóre innych kraje azjatyckie znacznie przekraczają 30% PKB.",
+    "author": "Beata Szydło",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-wynosi-udzial-inwestycji-pkb/",
+    "summary": "Udział inwestycji w PKB wynosi dziś ok. 20% a to jest niewiele, także w porównaniu z krajami naszej części Europy. Na przykład Czechy w niektórych latach dochodziły do 30% (…) Chiny osiągają 47% a niektóre innych kraje azjatyckie znacznie przekraczają 30% PKB. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "[Imigrantów] wlewa się codziennie do Europy mniej więcej 10 tys. ludzi.",
+    "author": "Kornel Morawiecki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-osob-dziennie-migruje-do-europy/",
+    "summary": "[Imigrantów] wlewa się codziennie do Europy mniej więcej 10 tys. ludzi. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "59% mieliśmy zadłużenia (Krakowa) przez pare lat, zeszły rok zakończyliśmy 49% zadłużeniem, a więc jednym z najniższych z wielkich miast",
+    "author": "Jacek Majchrowski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/zadluzenie-najwiekszych-polskich-miast-jak-wypada-krakow/",
+    "summary": "59% mieliśmy zadłużenia (Krakowa) przez pare lat, zeszły rok zakończyliśmy 49% zadłużeniem, a więc jednym z najniższych z wielkich miast Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Nowy Sącz pozyskał (z „dotacji” Unijnych) blisko pół miliarda złotych",
+    "author": "Ryszard Nowak",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/dotacje-unijne-dla-nowego-sacza-sprawdzamy-ryszarda-nowaka/",
+    "summary": "Nowy Sącz pozyskał (z „dotacji” Unijnych) blisko pół miliarda złotych Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "160 milionów wydawanych rocznie na Kancelarię Prezydenta, ten bizantyjski dwór z kilkuset osobami zatrudnionymi i średnią pensją 9000 złotych.",
     "author": "Jacek Wilk",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/szczepionki-powoduja-autyzm-kolejny-falsz-wilka-o-szczepionkach/",
-    "summary": "Jacek Wilk po raz kolejny podaje fałszywe informacje o szczepionkach. Przypominamy – szczepionki nie powodują autyzmu."
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-wynosi-utrzymania-kancelarii-prezydenta-rp/",
+    "summary": "160 milionów wydawanych rocznie na Kancelarię Prezydenta, ten bizantyjski dwór z kilkuset osobami zatrudnionymi i średnią pensją 9000 złotych. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "To, co było jednym z najważniejszych naszych działań, to zmiana, taka totalna zmiana polityki azylowej. Wprowadziliśmy przepisy, dzięki którym w Polsce nie przyjmujemy wniosków o azyl .",
-    "author": "Donald Tusk",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/czy-polska-przyjmuje-wnioski-o-azyl-falsz-tuska/",
-    "summary": "Donald Tusk powiedział, że w Polsce nie przyjmujemy wniosków o azyl. Prawo do ochrony międzynarodowej zostało ograniczone, a nie zniesione."
+    "quote": "Obniżyliśmy VAT do 5% na niektóre towary.",
+    "author": "Mateusz Morawiecki",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/obnizka-podatku-vat/",
+    "summary": "Obniżyliśmy VAT do 5% na niektóre towary. Ocena Demagoga: MANIPULACJA."
   },
   {
-    "quote": "Para 80-letnie małżeństwo zostało obrabowane przez imigrantów w Paryżu wczoraj w nocy. Ukradziono im telefony, portfele i ubrania. Pozostawiono ich upokarzonych tylko w bieliźnie.",
-    "author": "Michał Woś",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/protesty-we-francji-wos-podaje-grafike-wygenerowana-przez-ai/",
-    "summary": "W kontekście protestów we Francji w sieci pojawiają się mylące obrazy stworzone przez AI, a jeden z nich opublikował Michał Woś."
+    "quote": "Mówię teraz o pomocy militarnej, a można przy tym łatwo przejść do pomocy, do przywilejów, które rozdaliśmy Ukrainie, (…) chociażby 20 proc. miejsc w żłobku najpierw dla Ukraińców. Dlaczego matka polska ma być degradowana względem obywatela obcego kraju?",
+    "author": "Karolina Pikuła",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/ukrainskie-dzieci-z-pierwszenstwem-do-zlobka-to-nieprawda/",
+    "summary": "Mówię teraz o pomocy militarnej, a można przy tym łatwo przejść do pomocy, do przywilejów, które rozdaliśmy Ukrainie, (…) chociażby 20 proc. miejsc w żłobku najpierw dla Ukraińców. Dlaczego matka polska ma być degradowana względem obywatela obcego kraju? Ocena Demagoga: FAŁSZ."
   },
   {
-    "quote": "W Badenii-Wirtembergii od 2012 roku zawarto ponad 350 małżeństw z nieletnimi. Za Irakijczyków i Afgańczyków wychodzą nawet 11-letnie dziewczynki. Rozumiem, że gdyby do Urzędu Stanu Cywilnego w Warszawie przyszedł Irakijczyk ze swoją poślubioną w Niemczech 11-letnią żoną, Trzaskowski poleci transkrypcję takiego małżeństwa?",
-    "author": "Sławomir Mentzen",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/malzenstwa-z-dziecmi-w-niemczech-nie-sa-legalne/",
-    "summary": "Pojawiły się informacje o liczbie małżeństw z dziećmi w Niemczech. Jednak chodzi o takie, które zostały zawarte za granicą. Co mówią dane?"
+    "quote": "Żeby przeprowadzić referendum szczególnie w Polsce, w społeczeństwie, które niestety jest społeczeństwem nieuczestniczącym trzeba by było zmobilizować sporo głosujących (…) przypominam, że ledwo przebrnęliśmy przez referendum Unijne – akcesyjne, podobnie było z referendum Konstytucyjnym.",
+    "author": "Robert Biedroń",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-przebiegalo-referendum-konstytucyjne-i-akcesyjne-do-ue/",
+    "summary": "Żeby przeprowadzić referendum szczególnie w Polsce, w społeczeństwie, które niestety jest społeczeństwem nieuczestniczącym trzeba by było zmobilizować sporo głosujących (…) przypominam, że ledwo przebrnęliśmy przez referendum Unijne – akcesyjne, podobnie było z referendum Konstytucyjnym. Ocena Demagoga: FAŁSZ."
   },
   {
-    "quote": "Naprawdę, Kraków jest w bardzo trudnej sytuacji finansowej. Nie ma najważniejszych dokumentów planistycznych jak strategia rozwoju miasta czy plan ogólny .",
-    "author": "Monika Piątkowska",
-    "verdict": "Prawda",
-    "url": "https://demagog.org.pl/wypowiedzi/strategia-rozwoju-i-plan-ogolny-czy-krakow-nie-ma-tych-dokumentow/",
-    "summary": "Sprawdzamy wypowiedź Moniki Piątkowskiej, która twierdzi, że Kraków nie ma strategii rozwoju miasta ani planu ogólnego."
+    "quote": "Oczywiście, że my mamy migrację ekonomiczną do Polski. Ale to jest efekt tego, że my mamy najniższe bezrobocie (…) w Unii Europejskiej i nasi przedsiębiorcy sami występują z wnioskami o zgodę na przyjazd jakichś migrantów ekonomicznych.",
+    "author": "Marcin Ociepa",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-pracodawcy-sciagaja-migrantow-bo-mamy-niskie-bezrobocie/",
+    "summary": "Oczywiście, że my mamy migrację ekonomiczną do Polski. Ale to jest efekt tego, że my mamy najniższe bezrobocie (…) w Unii Europejskiej i nasi przedsiębiorcy sami występują z wnioskami o zgodę na przyjazd jakichś migrantów ekonomicznych. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Zmieniłem zdanie dlatego, że początkowo urzędnicy przekonywali nas, iż strefa [czystego transportu – przyp. Demagog] wykluczy 3 proc. najstarszych samochodów , a potem okazało się, że wyklucza 20 proc. najstarszych samochodów. Dlatego w 2022 roku zagłosowałem za nią, ale później już konsekwentnie, czterokrotnie przy kolejnych głosowaniach, jej nie popierałem.",
+    "quote": "W Polsce jest ponad 600 tysięcy nauczycieli.",
+    "author": "Elżbieta Witek",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ilu-jest-nauczycieli-w-polsce/",
+    "summary": "W Polsce jest ponad 600 tysięcy nauczycieli. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Zgodnie z Konstytucją, zgodnie z przepisami prawa, parlament może działać w składzie 458 parlamentarzystów pod warunkiem, że nikt nie wyraził zgody do objęcia mandatów.",
+    "author": "Tomasz Trela",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/mandaty-wasika-i-kaminskiego-sejm-moze-liczyc-458-poslow/",
+    "summary": "Zgodnie z Konstytucją, zgodnie z przepisami prawa, parlament może działać w składzie 458 parlamentarzystów pod warunkiem, że nikt nie wyraził zgody do objęcia mandatów. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Mandat poselski w Polsce jest mandatem wolnym. To oznacza, że nie jest się posłem tylko w tym okręgu, gdzie zostało się wybranym. Jest się posłem ogólnopolskim.",
+    "author": "Jarosław Sellin",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/mandat-wolny-jakie-sa-zasady-mandatu-poselskiego-w-polsce/",
+    "summary": "Mandat poselski w Polsce jest mandatem wolnym. To oznacza, że nie jest się posłem tylko w tym okręgu, gdzie zostało się wybranym. Jest się posłem ogólnopolskim. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Teraz, o ile się nie mylę, nie chcę rzucać kwotą, ale my za obsługę zadłużenia polskiego płacimy tyle, ile wydajemy na edukację.",
+    "author": "Adam Szłapka",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-polska-wydaje-na-edukacje-a-ile-na-obsluge-dlugu/",
+    "summary": "Teraz, o ile się nie mylę, nie chcę rzucać kwotą, ale my za obsługę zadłużenia polskiego płacimy tyle, ile wydajemy na edukację. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Od roku 2007 do roku 2014 Polska w rankingu korupcyjnym prowadzonym przez międzynarodowe firmy i organizacje, podniosła się z pozycji 61. na 35.",
+    "author": "Marcin Święcicki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ranking-korupcyjny-jak-zmienila-sie-w-nim-pozycja-polski/",
+    "summary": "Od roku 2007 do roku 2014 Polska w rankingu korupcyjnym prowadzonym przez międzynarodowe firmy i organizacje, podniosła się z pozycji 61. na 35. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Inflacja (w Polsce – przyp. Demagog) jest jedna z najwyższych w Europie, mimo że spada.",
+    "author": "Jan Grabiec",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/inflacja-w-polsce-coraz-nizsza-wciaz-wysoka-na-tle-europy/",
+    "summary": "Inflacja (w Polsce – przyp. Demagog) jest jedna z najwyższych w Europie, mimo że spada. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "W latach 2007-2015 wybudowaliśmy w Warszawie 3017 lokali komunalnych. Program Mieszkanie + realizuję od początku swej prezydentury.",
+    "author": "Hanna Gronkiewicz-Waltz",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-lokali-komunalnych-powstalo-w-warszawie/",
+    "summary": "W latach 2007-2015 wybudowaliśmy w Warszawie 3017 lokali komunalnych. Program Mieszkanie + realizuję od początku swej prezydentury. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Zaledwie 25% Polaków pozytywnie ocenia funkcjonowanie polskich sądów.",
+    "author": "Zbigniew Ziobro",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-polacy-oceniaja-funkcjonowanie-sadow/",
+    "summary": "Zaledwie 25% Polaków pozytywnie ocenia funkcjonowanie polskich sądów. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Warszawa ma 17 mld z kawałkiem budżetu, z czego 4,5 [mld – przyp. red.] pochodzi jako zadania zlecone ze Skarbu Państwa.",
+    "author": "Sławomir Antonik",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/jaki-budzet-ma-stolica/",
+    "summary": "Warszawa ma 17 mld z kawałkiem budżetu, z czego 4,5 [mld – przyp. red.] pochodzi jako zadania zlecone ze Skarbu Państwa. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "300 lat temu przyjeliśmy do Poznania Bambrów (…) Muzeum jest, święto Bambrów obchodzimy.",
+    "author": "Waldemar Witkowski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/kim-byli-bambrzy-przyjeci-do-poznania-sprawdzamy-w-witkowskiego/",
+    "summary": "300 lat temu przyjeliśmy do Poznania Bambrów (…) Muzeum jest, święto Bambrów obchodzimy. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Polskie siły powietrzne monitorowały litewską przestrzeń powietrzną w lipcu i sierpniu tego roku",
+    "author": "Grzegorz Schetyna",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-polskie-sily-powietrzne-monitorowaly-litewska-przestrzen-powietrzna/",
+    "summary": "Polskie siły powietrzne monitorowały litewską przestrzeń powietrzną w lipcu i sierpniu tego roku Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Gdyby ktoś mi powiedział w czerwcu, w lipcu po powstaniu Polskiej Grupy Górniczej, że w październiku będzie w Polskiej Grupie Górniczej plus, a jest 15 mln, że listopad kończy się plusem […], powiedziałbym bardzo bym pragnął żeby tak było.",
+    "author": "Grzegorz Tobiszowski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-francja-ma-najtanszy-prad-6/",
+    "summary": "Gdyby ktoś mi powiedział w czerwcu, w lipcu po powstaniu Polskiej Grupy Górniczej, że w październiku będzie w Polskiej Grupie Górniczej plus, a jest 15 mln, że listopad kończy się plusem […], powiedziałbym bardzo bym pragnął żeby tak było. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "W Warszawie jest 6 razy więcej sklepów monopolowych niż w całej Szwecji.",
+    "author": "Oskar Szafarowicz",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/sklepy-z-alkoholem-w-warszawie-jest-ich-wiecej-niz-w-szwecji/",
+    "summary": "W Warszawie jest 6 razy więcej sklepów monopolowych niż w całej Szwecji. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "81% [Polaków] procent popiera przynależność do NATO.",
+    "author": "Bronisław Komorowski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/stosunek-polakow-do-czlonkostwa-polski-w-nato/",
+    "summary": "81% [Polaków] procent popiera przynależność do NATO. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Nasze miasto [Rzeszów – przyp. Demagog] pod względem powierzchni ogólnej zieleni w przeliczeniu na jednego mieszkańca wyraźnie wyprzedza pozostałe miasta wojewódzkie. Zajmuje również 1. miejsce pod względem udziału terenów zieleni w ogólnej powierzchni miasta.",
+    "author": "Konrad Fijołek",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/rzeszow-najbardziej-zielonym-miastem-w-polsce-nie-do-konca/",
+    "summary": "Nasze miasto [Rzeszów – przyp. Demagog] pod względem powierzchni ogólnej zieleni w przeliczeniu na jednego mieszkańca wyraźnie wyprzedza pozostałe miasta wojewódzkie. Zajmuje również 1. miejsce pod względem udziału terenów zieleni w ogólnej powierzchni miasta. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "W marcu akceptacja obecności Polski w Unii Europejskiej osiągnęła rekordowy poziom, najwyższy od 2004 r., czyli 91%.",
+    "author": "Paulina Hennig-Kloska",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jakie-jest-poparcie-polakow-dla-czlonkostwa-w-unii-europejskiej/",
+    "summary": "W marcu akceptacja obecności Polski w Unii Europejskiej osiągnęła rekordowy poziom, najwyższy od 2004 r., czyli 91%. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "W bardzo ogólnej propozycji prezydenta Sopotu nie ma mowy o żadnych 10 sierotach, o których słyszę cały czas w internecie.",
+    "author": "Konrad Szymański",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/konrad-szymanski-o-pomocy-humanitarnej-dla-bliskiego-wschodu/",
+    "summary": "W bardzo ogólnej propozycji prezydenta Sopotu nie ma mowy o żadnych 10 sierotach, o których słyszę cały czas w internecie. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Kampanii „Kraków to stan umysłu”, za którą miasto w ubiegłym roku",
     "author": "Łukasz Gibała",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/sct-w-krakowie-ile-pojazdow-miala-wykluczyc-wedlug-urzednikow/",
-    "summary": "Sprawdzamy wypowiedź Łukasza Gibały, który zapewniał, że urzędnicy zapowiadali wykluczenie 3 proc. pojazdów z wjazdu do SCT w Krakowie."
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/koszty-kampanii-krakow-to-stan-umyslu-sprawdzamy-lukasza-gibale/",
+    "summary": "Kampanii „Kraków to stan umysłu”, za którą miasto w ubiegłym roku Ocena Demagoga: FAŁSZ."
   },
   {
-    "quote": "[…] Pozew dotyczy tego, że zarzuciłam panu radnemu Gibale, że w wielu sprawach, ważnych sprawach dla miasta, wstrzymywał się od głosu.",
-    "author": "Monika Piątkowska",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/pozew-sadowy-o-wiekszosc-manipulacja-kandydatki-na-prezydenta-krakowa/",
-    "summary": "Lawina pozwów w trybie przedwyborczym w Krakowie. Co wiemy o pozwie przeciwko kandydatce na urząd prezydenta miasta?"
+    "quote": "Chroniliście SKOK-i, chroniliście swoich kolesi. Dlatego z budżetu państwa ponad 4,5 mld zł trzeba było im wypłacić.",
+    "author": "Borys Budka",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jaka-kwote-wyplacono-poszkodowanym-w-zwiazku-z-upadkiem-skok/",
+    "summary": "Chroniliście SKOK-i, chroniliście swoich kolesi. Dlatego z budżetu państwa ponad 4,5 mld zł trzeba było im wypłacić. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Sześć departamentów nowych stworzył Aleksander Miszalski. Ja je zlikwiduję. Wszystkie.",
+    "quote": "Ja już jestem rekordzistą w tej chwili, w tej kadencji [nachodzącej X kadencji Sejmu – przyp. Demagog]. Nie ma posłów, którzy by byli więcej kadencji niż ja. Ja jestem nieprzerwanie od ’93 roku.",
+    "author": "Marek Sawicki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/poslowie-z-najdluzszym-stazem-co-laczy-sawickiego-i-kaczynskiego/",
+    "summary": "Ja już jestem rekordzistą w tej chwili, w tej kadencji [nachodzącej X kadencji Sejmu – przyp. Demagog]. Nie ma posłów, którzy by byli więcej kadencji niż ja. Ja jestem nieprzerwanie od ’93 roku. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Żłobki to wynalazek rządu Lenina, Aleksandry Kołłontaj, która stwierdziła, że praca kobiety w domu jest niepotrzebna. W związku z tym niech kobieta idzie do fabryki, a państwo zajmie się dziećmi. […] Dlaczego mówimy o tym, że dziecko wkrótce po urodzeniu musi iść do żłobka, a nie zostać z matką w domu?",
+    "author": "Ryszard Zajączkowski",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-zlobki-sa-wynalazkiem-rzadu-lenina/",
+    "summary": "Żłobki to wynalazek rządu Lenina, Aleksandry Kołłontaj, która stwierdziła, że praca kobiety w domu jest niepotrzebna. W związku z tym niech kobieta idzie do fabryki, a państwo zajmie się dziećmi. […] Dlaczego mówimy o tym, że dziecko wkrótce po urodzeniu musi iść do żłobka, a nie zostać z matką w domu? Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Wszystko się rozpoczęło w 2011 r. od orzeczenia Trybunału Konstytucyjnego, który to rejestrując symbole NOP–u, między innymi krzyż celtycki czy, przepraszam, to było „Zakaz pedałowania”, nie stwierdził żadnych naruszeń z punktu widzenia konstytucyjnego, potem sąd musiał to zarejestrować.",
+    "author": "Patryk Jaki",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/stanowisko-trybunalu-konstytucyjnego-w-sprawie-symboli-narodowego-odrodzenia-polski/",
+    "summary": "Wszystko się rozpoczęło w 2011 r. od orzeczenia Trybunału Konstytucyjnego, który to rejestrując symbole NOP–u, między innymi krzyż celtycki czy, przepraszam, to było „Zakaz pedałowania”, nie stwierdził żadnych naruszeń z punktu widzenia konstytucyjnego, potem sąd musiał to zarejestrować. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "PKP zarządza dzisiaj niespełna 19 tys. km linii kolejowych.",
+    "author": "Mateusz Morawiecki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/mateusz-morawiecki-o-pkp/",
+    "summary": "PKP zarządza dzisiaj niespełna 19 tys. km linii kolejowych. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Na ochronę zdrowia wydajemy o dobrych parę punktów procentowych PKB mniej niż nasi zachodni czy nasi północni sąsiedzi.",
+    "author": "Adrian Zandberg",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/wydatki-na-ochrone-zdrowia-w-polsce-na-tle-europy/",
+    "summary": "Na ochronę zdrowia wydajemy o dobrych parę punktów procentowych PKB mniej niż nasi zachodni czy nasi północni sąsiedzi. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Podsumowanie ubiegłego roku pokazuje, że w istocie aż o 6% spadły przychody z tytułu prowizji i opłat w bankach.",
+    "author": "Wiesław Janczyk",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/jakie-sa-efekty-wprowadzenia-podatku-bankowego-2/",
+    "summary": "Podsumowanie ubiegłego roku pokazuje, że w istocie aż o 6% spadły przychody z tytułu prowizji i opłat w bankach. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Zgodnie z danymi GUS-u w ubiegłym roku ceny na półkach wzrosły o 6%. Żywność drożeje najszybciej od lat.",
+    "author": "Sławomir Neumann",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jak-szybko-drozeje-zywnosc/",
+    "summary": "Zgodnie z danymi GUS-u w ubiegłym roku ceny na półkach wzrosły o 6%. Żywność drożeje najszybciej od lat. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Jest instrukcja z roku 2005  w Ministerstwie Obrony, która ściśle określa, kiedy, kto i jakie dokumenty powinien niszczyć.",
+    "author": "Tomasz Siemoniak",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-istnieja-instrukcje-dotyczace-niszczenia-dokumentow-mon/",
+    "summary": "Jest instrukcja z roku 2005  w Ministerstwie Obrony, która ściśle określa, kiedy, kto i jakie dokumenty powinien niszczyć. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "(…) ostatnie decyzje największych właściwie, w największych sprawach aferalnych dotyczących waluty decyzją sądu, m.in. w Stanach Zjednoczonych, czy w Szwajcarii doprowadziło do ukarania sześciu największych banków na olbrzymie kwoty za zmowę w sprawie waluty",
+    "author": "Andrzej Jaworski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/co-powiedzial-andrzej-jaworski-o-zmowie-w-sprawie-waluty/",
+    "summary": "(…) ostatnie decyzje największych właściwie, w największych sprawach aferalnych dotyczących waluty decyzją sądu, m.in. w Stanach Zjednoczonych, czy w Szwajcarii doprowadziło do ukarania sześciu największych banków na olbrzymie kwoty za zmowę w sprawie waluty Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Traktat z Lizbony, mówię to bez entuzjazmu, nie wzmocnił roli ministrów spraw zagranicznych. Kiedyś brali oni udział w Radach Europejskich, dziś nie biorą.",
+    "author": "Radosław Sikorski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/minister-spraw-zagranicznych-w-swietle-traktatu-lizbonskiego/",
+    "summary": "Traktat z Lizbony, mówię to bez entuzjazmu, nie wzmocnił roli ministrów spraw zagranicznych. Kiedyś brali oni udział w Radach Europejskich, dziś nie biorą. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "W nowym Kodeksie prawa kanonicznego, wprowadzonym 40 lat temu, za pontyfikatu Jana Pawła II, pedofilia została przeniesiona z grupy przestępstw najcięższych do pospolitych.",
+    "author": "Joanna Senyszyn",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-jan-pawel-ii-potepial-pedofilie-sprawdzamy-prawo-koscielne/",
+    "summary": "W nowym Kodeksie prawa kanonicznego, wprowadzonym 40 lat temu, za pontyfikatu Jana Pawła II, pedofilia została przeniesiona z grupy przestępstw najcięższych do pospolitych. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Chciałem tutaj przypomnieć, że 13 września 2017 r. ponad 180 naukowców i lekarzy z 36 krajów podpisało apel, w którym domagali się oni zawieszenia technologii 5G w Europie.",
+    "author": "Robert Majka",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/robert-majka-o-apelu-naukowcow-dotyczacym-5g/",
+    "summary": "Chciałem tutaj przypomnieć, że 13 września 2017 r. ponad 180 naukowców i lekarzy z 36 krajów podpisało apel, w którym domagali się oni zawieszenia technologii 5G w Europie. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Trybunał Konstytucyjny Portugalii orzekł, że ustawa legalizująca eutanazję jest niezgodna z konstytucją.",
+    "author": "Michał Wójcik",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-portugalski-tk-orzekl-ze-ustawa-legalizujaca-eutanazje-jest-niezgodna-z-konstytucja/",
+    "summary": "Trybunał Konstytucyjny Portugalii orzekł, że ustawa legalizująca eutanazję jest niezgodna z konstytucją. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Mamy ponad 30 [spółek], gdzie Gdańsk jest właścicielem albo współwłaścicielem, jak tylko popatrzy się na same spółki budownictwa komunalnego, to – o czym wspomniałem – jest ich aż trzy.",
+    "author": "Jarosław Wałęsa",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-spolek-posiada-gdansk/",
+    "summary": "Mamy ponad 30 [spółek], gdzie Gdańsk jest właścicielem albo współwłaścicielem, jak tylko popatrzy się na same spółki budownictwa komunalnego, to – o czym wspomniałem – jest ich aż trzy. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Mandat poselski daje możliwość interwencji w sprawach lokalnych.",
+    "author": "Jakub Baran",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/na-co-pozwala-mandat-poselski-weryfikacja-slow-jakuba-barana/",
+    "summary": "Mandat poselski daje możliwość interwencji w sprawach lokalnych. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "[1/2]W PL ilosc patentow na 1mln mieszk. jest mniejsza niz w Niemczech 28 razy, w Szwajcarii 68 razy. I wciaz spada: http://t.co/vmBWiJNq3c",
     "author": "Łukasz Gibała",
-    "verdict": "Prawda",
-    "url": "https://demagog.org.pl/wypowiedzi/nowe-departamenty-w-krakowskim-magistracie-ile-utworzyl-ich-miszalski/",
-    "summary": "Sprawdzamy wypowiedź kandydata na prezydenta Krakowa, Łukasza Gibały, na temat nowych departamentów miejskiego magistratu."
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/ilosc-patentow-w-polsce-weryfikacja-wypowiedzi-lukasza-gibaly/",
+    "summary": "[1/2]W PL ilosc patentow na 1mln mieszk. jest mniejsza niz w Niemczech 28 razy, w Szwajcarii 68 razy. I wciaz spada: http://t.co/vmBWiJNq3c Ocena Demagoga: MANIPULACJA."
   },
   {
-    "quote": "Ja rzeczywiście wnioskowałam o 10 złotych [opłaty turystycznej – przyp. Demagog], ministerstwo mnie przekonało: 80 proc. turystów [w Krakowie – przyp. Demagog] , szanowni państwo, to są turyści krajowi .",
-    "author": "Monika Piątkowska",
-    "verdict": "Prawda",
-    "url": "https://demagog.org.pl/wypowiedzi/turysci-w-krakowie-jaki-procent-z-nich-to-obcokrajowcy/",
-    "summary": "Sprawdzamy wypowiedź Piątkowskiej, która mówi o wprowadzeniu opłaty turystycznej i przytacza statystyki na temat turystów w Krakowie."
+    "quote": "Dlaczego państwo wyrzucacie wybory korespondencyjne? W ostatnim okresie wzięło w nich udział 600 tys. osób.",
+    "author": "Krzysztof Grabczuk",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/rzad-wyrzuca-wybory-korespondencyjne-nie-ma-takiego-planu/",
+    "summary": "Dlaczego państwo wyrzucacie wybory korespondencyjne? W ostatnim okresie wzięło w nich udział 600 tys. osób. Ocena Demagoga: MANIPULACJA."
   },
   {
-    "quote": "15 minut to za mało, żeby dojechać do pracy. Za mało, żeby dojechać do szkoły. A dokładnie tyle wynosi dziś czas biletu, który wprowadził Aleksander Miszalski, szukając oszczędności w kieszeniach mieszkańców […]. Dodatkowo, system, który ma wejść w życie od 2027 roku, wciąż jest mieszkańcom Krakowa nieznany, a z moich kontroli poselskich wynika, że będzie on skomplikowany. Efekt widać już dziś: liczba podróży tramwajami spadła w ciągu roku aż o 5%.",
-    "author": "Daria Gosek-Popiołek",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/krakowska-komunikacja-ma-mniej-pasazerow-spadek-nastapil-przed-zmiana-cen-biletow/",
-    "summary": "Sprawdzamy wypowiedź Darii Gosek-Popiołek, która krytykuje zmiany cen krakowskiej komunikacji i mówi, że spadła liczba podróży tramwajami."
+    "quote": "74% Polaków jest przeciwnych kwotom (relokacji uchodźców – przyp. Demagog).",
+    "author": "Elżbieta Zielińska",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ilu-polakow-sprzeciwia-sie-relokacji-uchodzcow/",
+    "summary": "74% Polaków jest przeciwnych kwotom (relokacji uchodźców – przyp. Demagog). Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Od zeszłego roku bezrobocie w Krakowie wśród młodych wzrosło o ponad 45 proc.! Jeszcze parę miesięcy temu mówiłam o 40 proc., dziś to już 45 proc. Ten niebezpieczny trend trzeba jak najszybciej odwrócić!",
-    "author": "Aleksandra Owca",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/bezrobocie-wsrod-mlodych-w-krakowie-jak-zmienilo-sie-od-2025-roku/",
-    "summary": "W Krakowie przybyło zarejestrowanych bezrobotnych wśród młodych osób. Z czego wynika ta zmiana? Wyjaśniamy."
-  },
-  {
-    "quote": "Pan @NawrockiKn stwierdził, że nie widzi wzrostu zagrożenia ze strony Rosji. Nie widzi też problemu w obecności w polskiej polityce Brauna i jego prorosyjskiej partii. Dzięki za szczerość.",
+    "quote": "Myśmy naprawdę zrobili największy plac budowy w Polsce. Inwestycje, kiedy byłem premierem, to były największe inwestycje w historii Polski i w historii Europy.",
     "author": "Donald Tusk",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/nawrocki-nie-widzi-wzrostu-rosyjskiego-zagrozenia-tusk-wybiorczo-go-cytuje/",
-    "summary": "Sprawdzamy wypowiedź Donalda Tuska, który napisał, że prezydent Nawrocki nie widzi wzrostu zagrożenia ze strony Rosji."
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/szybki-fact-check-expose-rekordowe-inwestycje-za-rzadow-po-psl/",
+    "summary": "Myśmy naprawdę zrobili największy plac budowy w Polsce. Inwestycje, kiedy byłem premierem, to były największe inwestycje w historii Polski i w historii Europy. Ocena Demagoga: FAŁSZ."
   },
   {
-    "quote": "Nie, nie jest zamknięta [porodówka w Lesku – przyp. Demagog].",
-    "author": "Donald Tusk",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/porodowka-w-lesku-falsz-tuska-o-podkarpackim-szpitalu/",
-    "summary": "Donald Tusk powiedział, że porodówka w Lesku nie została zamknięta. To fałsz – jej działanie zawieszono już w 2025 roku."
+    "quote": "Wczoraj w Sejmie większość koalicyjna nie zgodziła się na debatę o górnictwie, politycy koalicji mówili, że nie można politycznie rozmawiać o górnictwie w Sejmie, skoro toczą się rozmowy z górnikami.",
+    "author": "Zbyszek Zaborowski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/debata-w-sejmie-dotyczaca-strajku-strajknaslasku/",
+    "summary": "Wczoraj w Sejmie większość koalicyjna nie zgodziła się na debatę o górnictwie, politycy koalicji mówili, że nie można politycznie rozmawiać o górnictwie w Sejmie, skoro toczą się rozmowy z górnikami. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Paliwo po 5.18. Mogę być winny grosika? [ zdjęcie ]",
-    "author": "Donald Tusk",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/tusk-znalazl-paliwo-po-518-zl-srednia-cena-ciagle-jest-wyzsza/",
-    "summary": "Donald Tusk pokazał stację, na której cena paliwa wyniosła 5,18 zł. Czy oznacza to, że spełnił obietnicę obniżenia cen? Sprawdzamy."
+    "quote": "Bo na razie na 130 tysięcy lekarzy i dwieście tysięcy pielęgniarek podpisało trzy tysiące osób, nie sądzę żeby to był jakiś wielki problem społeczny.",
+    "author": "Stefan Niesiołowski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ilu-lekarzy-podpisalo-deklaracje-wiary-sprawdzamy-s-niesiolowskiego/",
+    "summary": "Bo na razie na 130 tysięcy lekarzy i dwieście tysięcy pielęgniarek podpisało trzy tysiące osób, nie sądzę żeby to był jakiś wielki problem społeczny. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Tak, jak mówiłem, Polska nie będzie przyjmować migrantów w ramach Paktu Migracyjnego. Ani płacić za to. To już decyzja. Robimy, nie gadamy!",
-    "author": "Donald Tusk",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/zwolnienie-polski-z-obowiazkow-paktu-migracyjnego-decyzja-jeszcze-nie-zapadla/",
-    "summary": "Komisja Europejska w ramach paktu migracyjnego podjęła decyzję o uznaniu Polski za kraj w „znaczącej sytuacji migracyjnej”. Co to oznacza?"
+    "quote": "Z tym ograniczaniem prędkości jest tak: (…) jeśli dojdzie do wypadku, do potrącenia pieszego, przy prędkości 30 km/h, to 9 na 10 pieszych przeżyje. Jeżeli ta prędkość wynosi 50 km/h, to połowa z pieszych przeżyje. Jeżeli ta prędkość przekracza 60 km/h, to 9 na 10 poniesie śmierć.",
+    "author": "Agnieszka Dziemianowicz-Bąk",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/jaka-szanse-na-przezycie-ma-pieszy-potracony-przez-auto-jadace-30-km-h/",
+    "summary": "Z tym ograniczaniem prędkości jest tak: (…) jeśli dojdzie do wypadku, do potrącenia pieszego, przy prędkości 30 km/h, to 9 na 10 pieszych przeżyje. Jeżeli ta prędkość wynosi 50 km/h, to połowa z pieszych przeżyje. Jeżeli ta prędkość przekracza 60 km/h, to 9 na 10 poniesie śmierć. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Prezydent Nawrocki obiecał tani prąd i w związku z tym postanowił zawetować ustawę gwarantującą… tani prąd. Czego nie rozumiecie?",
-    "author": "Donald Tusk",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/prezydent-nawrocki-zawetowal-ustawe-o-tanim-pradzie-premier-tusk-manipuluje/",
-    "summary": "Prezydent Nawrocki przeciwko zamrożeniu ceny prądu? Tak twierdzi premier Tusk. Wprowadza jednak w błąd. Dlaczego?"
+    "quote": "Zostało wydane tzw. postanowienie sygnalizacyjne, w którym trybunał wskazał na konieczność uregulowania ograniczonego dostępu do medycznej marihuany, obecnie ten dostęp jest ale tylko w wypadku importu docelowego tzn. jeśli uzyskamy zgodę ministra zdrowia to w określonych sytuacjach może pozwolić na ściągnięcie z zagranicy medycznej marihuany ale takich przypadków w ciągu roku jest kilkanaście.",
+    "author": "Adam Bodnar",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/adam-bodnar-o-dostepie-do-medycznej-marihuany/",
+    "summary": "Zostało wydane tzw. postanowienie sygnalizacyjne, w którym trybunał wskazał na konieczność uregulowania ograniczonego dostępu do medycznej marihuany, obecnie ten dostęp jest ale tylko w wypadku importu docelowego tzn. jeśli uzyskamy zgodę ministra zdrowia to w określonych sytuacjach może pozwolić na ściągnięcie z zagranicy medycznej marihuany ale takich przypadków w ciągu roku jest kilkanaście. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Dotychczasowy minister finansów pan Andrzej Domański będzie ministrem finansów i gospodarki. To jest pierwsze tego typu przedsięwzięcie chyba w całej naszej historii demokratycznej Polski, aby w jednym ręku skupić decyzje i gospodarcze, stricte gospodarcze, i finansowe.",
-    "author": "Donald Tusk",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/finanse-i-gospodarka-pierwszy-raz-pod-jednym-ministrem-to-falsz/",
-    "summary": "Andrzej Domański zostanie ministrem finansów i gospodarki. Według Donalda Tuska to pierwsza taka sytuacja w historii. Sprawdziliśmy to."
+    "quote": "Na przykład w roku 2005, kiedy szliśmy do kampanii wyborczej z hasłem otwarcia zawodów prawniczych, Polacy poparli to hasło. My chcieliśmy… Stworzyliśmy rząd i chcieliśmy ten program zrealizować. I co się okazało? Trybunał Konstytucyjny powiedział, że spełnienie nadziei wielu ludzi, to znaczy wielu młodych ludzi, otwarcie zawodów prawniczych, to jest niezgodne z Konstytucją. Nie mieli absolutnie takiego prawa. Nie ma takiego zapisu w Konstytucji.",
+    "author": "Patryk Jaki",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-otwieranie-zawodow-prawniczych-jest-zgodne-z-konstytucja/",
+    "summary": "Na przykład w roku 2005, kiedy szliśmy do kampanii wyborczej z hasłem otwarcia zawodów prawniczych, Polacy poparli to hasło. My chcieliśmy… Stworzyliśmy rząd i chcieliśmy ten program zrealizować. I co się okazało? Trybunał Konstytucyjny powiedział, że spełnienie nadziei wielu ludzi, to znaczy wielu młodych ludzi, otwarcie zawodów prawniczych, to jest niezgodne z Konstytucją. Nie mieli absolutnie takiego prawa. Nie ma takiego zapisu w Konstytucji. Ocena Demagoga: FAŁSZ."
   },
   {
-    "quote": "Wiecie, ile naszymi decyzjami trafiło pieniędzy do polskich rodzin z tytułu programu 800 plus? 62 mld. […] 62 mld zł tylko z tego tytułu vs 16 mld wtedy, kiedy PiS ten program zaczynał.",
-    "author": "Donald Tusk",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/tusk-porownal-wydatki-na-500-plus-i-800-plus-dlaczego-to-manipulacja/",
-    "summary": "Według Donalda Tuska dzięki decyzjom obecnego rządu zwiększyły się wydatki na program 800 plus. Jego wypowiedź to jednak manipulacja."
+    "quote": "Prawie 1,5 miliona ludzi w Polsce pracuje na umowach śmieciowych.",
+    "author": "Dariusz Joński",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-osob-pracuje-na-smieciowkach-analiza-slow-dariusza-jonskiego/",
+    "summary": "Prawie 1,5 miliona ludzi w Polsce pracuje na umowach śmieciowych. Ocena Demagoga: PRAWDA."
   },
   {
-    "quote": "Ja widziałem te efekty działań. […] przymusowe, brutalne wywłaszczenia [na potrzeby budowy CPK – przyp. Demagog].",
-    "author": "Donald Tusk",
-    "verdict": "Fałsz",
-    "url": "https://demagog.org.pl/wypowiedzi/brutalne-wywlaszczenia-pod-budowe-cpk-falsz-tuska/",
-    "summary": "Według Donalda Tuska w okresie rządów PiS miały miejsce brutalne wywłaszczenia pod budowę CPK. W rzeczywistości do wywłaszczeń nie doszło."
+    "quote": "Inni prezydenci również przez kilka miesięcy nie przyjmowali ślubowania, bo mieli zastrzeżenia do kandydatów.",
+    "author": "Stanisław Piotrowicz",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-wczesniej-rowniez-wsztrzymywano-slubowania-sedziow-w-trybunale-konstytucyjnym/",
+    "summary": "Inni prezydenci również przez kilka miesięcy nie przyjmowali ślubowania, bo mieli zastrzeżenia do kandydatów. Ocena Demagoga: MANIPULACJA."
   },
   {
-    "quote": "W 2023, mówię cały czas o ostatnim roku rządu PiS, w lutym inflacja wynosiła 18,4 proc. My dzisiaj mamy 4,1 i będzie lepiej.",
-    "author": "Donald Tusk",
-    "verdict": "Manipulacja",
-    "url": "https://demagog.org.pl/wypowiedzi/expose-premiera-tuska-manipulacja-na-temat-inflacji-za-rzadow-pis/",
-    "summary": "Donald Tusk wygłosił exposé. Premier manipulował danymi. Spadek inflacji za jego rządów nie jest aż tak duży."
+    "quote": "Według danych Głównego Urzędu Statystycznego w zeszłym roku w Polsce było niemal 30 mln pojazdów.",
+    "author": "Franciszek Sterczewski",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-pojazdow-bylo-w-polsce-w-zeszlym-roku/",
+    "summary": "Według danych Głównego Urzędu Statystycznego w zeszłym roku w Polsce było niemal 30 mln pojazdów. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Pan poseł Raś pytał o nagrywanie (głosowania – przyp. Demagog) i wskazywał, że to jest pogwałcenie zasad dotyczących tajności. A chciałbym wskazać, że już dzisiaj można rejestrować tego typu wydarzenia i już dzisiaj osoba, która jest w komisji wyborczej, może takiego nagrania dokonać.",
+    "author": "Janusz Cieszyński",
+    "verdict": "MANIPULACJA",
+    "url": "https://demagog.org.pl/wypowiedzi/nagrywanie-wyborow-dopuszczalne-ale-nie-w-kazdej-sytuacji/",
+    "summary": "Pan poseł Raś pytał o nagrywanie (głosowania – przyp. Demagog) i wskazywał, że to jest pogwałcenie zasad dotyczących tajności. A chciałbym wskazać, że już dzisiaj można rejestrować tego typu wydarzenia i już dzisiaj osoba, która jest w komisji wyborczej, może takiego nagrania dokonać. Ocena Demagoga: MANIPULACJA."
+  },
+  {
+    "quote": "Pani redaktor, trzeba pamiętać, co 5 chyba lat temu zrobił prezydent Obama. W dniu agresji Związku Radzieckiego na Polskę właściwie zlikwidował program tarczy antyrakietowej w Polsce.",
+    "author": "Jan Krzysztof Bielecki",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/likwidacja-programu-tarczy-antyrakietowej-w-polsce/",
+    "summary": "Pani redaktor, trzeba pamiętać, co 5 chyba lat temu zrobił prezydent Obama. W dniu agresji Związku Radzieckiego na Polskę właściwie zlikwidował program tarczy antyrakietowej w Polsce. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Mamy dzisiaj świetne wskaźniki gospodarcze. Na przestrzeni ostatnich 4 lat najwyższy wzrost PKB w państwach OECD.",
+    "author": "Oskar Szafarowicz",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/wzrost-pkb-w-krajach-oecd-ktore-miejsce-zajmuje-polska/",
+    "summary": "Mamy dzisiaj świetne wskaźniki gospodarcze. Na przestrzeni ostatnich 4 lat najwyższy wzrost PKB w państwach OECD. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Czym się różnimy, jeżeli chodzi o Litwę, Łotwę, Estonię? Tam stopy procentowe są równe 0. (…) Tam obywatele nie odczuwają podwyższonych stóp procentowych i nie płacą dwa razy więcej za kredyty.",
+    "author": "Magdalena Sroka",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-wynosza-stopy-procentowe-w-litwie-lotwie-i-estonii/",
+    "summary": "Czym się różnimy, jeżeli chodzi o Litwę, Łotwę, Estonię? Tam stopy procentowe są równe 0. (…) Tam obywatele nie odczuwają podwyższonych stóp procentowych i nie płacą dwa razy więcej za kredyty. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Wywóz leków przez hurtownie będzie mógł nastąpić tylko, kiedy Główny Inspektor Farmaceutyczny wyrazi na to zgodę.",
+    "author": "Ewa Kopacz",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/wywoz-lekow-za-granice-jakie-beda-regulacje-dla-hurtowni/",
+    "summary": "Wywóz leków przez hurtownie będzie mógł nastąpić tylko, kiedy Główny Inspektor Farmaceutyczny wyrazi na to zgodę. Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Dziś, kiedy tam sytuacja na rynku pracy też jest trudniejsza po kryzysie w całej Europie, bezrobocie w strefie euro jest 11,5, średnia w Unii Europejskiej to jest 10,1, w Polsce 8,8.",
+    "author": "Władysław Kosiniak-Kamysz",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/wladyslaw-kosiniak-kamysz-o-bezrobociu-w-polsce-na-tle-europy/",
+    "summary": "Dziś, kiedy tam sytuacja na rynku pracy też jest trudniejsza po kryzysie w całej Europie, bezrobocie w strefie euro jest 11,5, średnia w Unii Europejskiej to jest 10,1, w Polsce 8,8. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Polskie prawo jest jednoznaczne, propagowanie faszyzmu jest karane, zagrożone karą więzienia do lat dwóch.",
+    "author": "Adam Bielan",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-propagowanie-faszyzmu-jest-karalne/",
+    "summary": "Polskie prawo jest jednoznaczne, propagowanie faszyzmu jest karane, zagrożone karą więzienia do lat dwóch. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Do dzisiaj tarcza finansowa pomogła 190 tys. firm – od 1 maja na kwotę 37 mld zł.",
+    "author": "Krzysztof Mazur",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/ile-srodkow-wydano-z-tarczy-finansowej/",
+    "summary": "Do dzisiaj tarcza finansowa pomogła 190 tys. firm – od 1 maja na kwotę 37 mld zł. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "PKW rozpatruje sprawozdanie pół roku od złożenia, a nasz dokument za rok 2014 zostanie złożony pod koniec marca, a więc musi być przyjęty lub odrzucony do końca września tego roku.",
+    "author": "Stanisław Żółtek",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/sprawozdanie-partii-dla-pkw-jakie-sa-obowiazujace-terminy/",
+    "summary": "PKW rozpatruje sprawozdanie pół roku od złożenia, a nasz dokument za rok 2014 zostanie złożony pod koniec marca, a więc musi być przyjęty lub odrzucony do końca września tego roku. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Komunikacja niskoemisyjna – również mamy 100 mln zł (w MRPO)",
+    "author": "Wojciech Kozak",
+    "verdict": "FAŁSZ",
+    "url": "https://demagog.org.pl/wypowiedzi/srodki-malopolski-na-transport-niskoemisyjny-wg-mrpo/",
+    "summary": "Komunikacja niskoemisyjna – również mamy 100 mln zł (w MRPO) Ocena Demagoga: FAŁSZ."
+  },
+  {
+    "quote": "Panie redaktorze, krótka pamięć. Nie pamięta pan? Agencja Bezpieczeństwa Wewnętrznego – w CAT-cie został zarejestrowany śp. Lech Kaczyński do bazy danych.",
+    "author": "Marek Opioła",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/czy-lech-kaczynski-zostal-zarejestrowany-w-cat-cie/",
+    "summary": "Panie redaktorze, krótka pamięć. Nie pamięta pan? Agencja Bezpieczeństwa Wewnętrznego – w CAT-cie został zarejestrowany śp. Lech Kaczyński do bazy danych. Ocena Demagoga: PRAWDA."
+  },
+  {
+    "quote": "Stan polskiej gospodarki wyraźnie się pogarsza. Pod względem konkurencyjności jesteśmy już na 50. miejscu.",
+    "author": "Małgorzata Pępek",
+    "verdict": "PRAWDA",
+    "url": "https://demagog.org.pl/wypowiedzi/konkurencyjnosc-gospodarki-ktore-miejsce-zajmuje-polska/",
+    "summary": "Stan polskiej gospodarki wyraźnie się pogarsza. Pod względem konkurencyjności jesteśmy już na 50. miejscu. Ocena Demagoga: PRAWDA."
   }
 ]

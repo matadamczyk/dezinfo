@@ -252,3 +252,5 @@ data/chroma_db/
 data/history.db
 data/history.db-*
 data/knowledge_graph.graphml
+
+/AGENTS.md
