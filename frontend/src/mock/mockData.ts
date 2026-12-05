@@ -27,6 +27,22 @@ export const POLISH_POLITICAL_USE_CASES: UseCase[] = [
           ['Sejm_RP', 'status_prac', 'Brak_Projektu_Konfiskaty'],
           ['Konfiskata_50%_Oszczędności', 'sprzeczność_z', 'Ustawa_o_BFG'],
         ],
+        sources: [
+          {
+            title: 'Bankowy Fundusz Gwarancyjny',
+            url: 'https://pl.wikipedia.org/wiki/Bankowy_Fundusz_Gwarancyjny',
+            source_type: 'wikipedia',
+            snippet: 'Bankowy Fundusz Gwarancyjny gwarantuje depozyty bankowe w Polsce do równowartości 100 000 euro na deponenta w jednym banku.',
+            distance: 6.12,
+          },
+          {
+            title: 'Raport Demagog: Dezinformacja o konfiskacie oszczędności',
+            url: 'https://demagog.org.pl/',
+            source_type: 'demagog',
+            snippet: 'W polskim procesie legislacyjnym nie istnieją projekty ustaw przewidujące konfiskatę oszczędności obywateli z rachunków bankowych.',
+            distance: 7.45,
+          },
+        ],
       },
     },
   },
@@ -56,6 +72,22 @@ export const POLISH_POLITICAL_USE_CASES: UseCase[] = [
           ['Eurostat_Polska', 'pozycja_w_UE', '2_Najniższe_w_Europie'],
           ['Wzrost_Bezrobocia_o_25%', 'błędna_interpretacja', 'Korekta_Sezonowa'],
         ],
+        sources: [
+          {
+            title: 'Główny Urząd Statystyczny',
+            url: 'https://pl.wikipedia.org/wiki/G%C5%82%C3%B3wny_Urz%C4%85d_Statystyczny',
+            source_type: 'wikipedia',
+            snippet: 'Główny Urząd Statystyczny publikuje miesięczne dane dotyczące stopy bezrobocia rejestrowanego w Polsce.',
+            distance: 7.21,
+          },
+          {
+            title: 'Raport Demagog: Statystyki rynku pracy i bezrobocia',
+            url: 'https://demagog.org.pl/',
+            source_type: 'demagog',
+            snippet: 'Mylenie punktów procentowych z relatywną zmianą procentową jest częstą formą manipulacji w debacie publicznej.',
+            distance: 8.03,
+          },
+        ],
       },
     },
   },
@@ -84,6 +116,15 @@ export const POLISH_POLITICAL_USE_CASES: UseCase[] = [
           ['Inwestycja_S19', 'należy_do', 'Szlak_Via_Carpatia'],
           ['Rządowy_Program_Dróg', 'finansuje', 'Budowa_S19'],
         ],
+        sources: [
+          {
+            title: 'Droga ekspresowa S19 (Polska)',
+            url: 'https://pl.wikipedia.org/wiki/Droga_ekspresowa_S19_(Polska)',
+            source_type: 'wikipedia',
+            snippet: 'Droga ekspresowa S19 jest elementem międzynarodowego szlaku komunikacyjnego Via Carpatia przebiegającego przez wschodnią Polskę.',
+            distance: 5.88,
+          },
+        ],
       },
     },
   },
@@ -110,6 +151,7 @@ export const POLISH_POLITICAL_USE_CASES: UseCase[] = [
           ['Baza_Wiedzy_GraphRAG', 'status_podmiotu', 'Brak_Węzła_Referencyjnego'],
           ['Rejestr_Publiczny', 'weryfikacja', 'Zdarzenie_Nieweryfikowalne'],
         ],
+        sources: [],
       },
     },
   },
@@ -144,6 +186,15 @@ export function generateCustomMockResponse(text: string): AnalysisResponse {
           ['Baza_FactCheckingowa', 'weryfikacja', 'Sprzeczność_z_Faktami'],
           ['Analizowany_Tekst', 'kwestionuje', 'Stan_Faktyczny'],
         ],
+        sources: [
+          {
+            title: 'Portal fact-checkingowy Demagog',
+            url: 'https://demagog.org.pl/',
+            source_type: 'demagog',
+            snippet: 'Weryfikacja twierdzeń w trybie demonstracyjnym w oparciu o bazę raportów fact-checkingowych.',
+            distance: 9.15,
+          },
+        ],
       },
     };
   }
@@ -163,6 +214,7 @@ export function generateCustomMockResponse(text: string): AnalysisResponse {
         ['Wprowadzony_Tekst', 'analizowany_w', 'Tryb_Demonstracyjny'],
         ['Graf_Wiedzy', 'stan_indeksu', 'Brak_Dopasowania_Semantycznego'],
       ],
+      sources: [],
     },
   };
 }

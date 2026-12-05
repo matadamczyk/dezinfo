@@ -1,4 +1,4 @@
-import type { AnalysisResponse, RawBackendResponse, VerdictType } from '../types/analysis';
+import type { AnalysisResponse, RawBackendResponse, SourceItem, VerdictType } from '../types/analysis';
 import { generateCustomMockResponse } from '../mock/mockData';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '';
@@ -11,6 +11,26 @@ function normalizeVerdict(rawVerdict: string | undefined): VerdictType {
   if (upper === 'MANIPULACJA') return 'Manipulacja';
   if (upper === 'BRAK DANYCH' || upper === 'NIEZWERYFIKOWANE' || upper === 'BRAK_DANYCH') return 'Brak danych';
   return rawVerdict;
+}
+
+function normalizeSources(rawSources: Partial<SourceItem>[] | undefined): SourceItem[] {
+  if (!Array.isArray(rawSources)) return [];
+  return rawSources
+    .filter((item): item is Partial<SourceItem> & { url: string } => {
+      const url = typeof item?.url === 'string' ? item.url.trim() : '';
+      return url.startsWith('http://') || url.startsWith('https://');
+    })
+    .map((item) => {
+      const rawType = (item.source_type || 'unknown').toLowerCase();
+      const sourceType = rawType === 'wiki' ? 'wikipedia' : rawType;
+      return {
+        title: (item.title || 'Źródło referencyjne').trim(),
+        url: item.url.trim(),
+        source_type: sourceType,
+        snippet: (item.snippet || '').trim(),
+        distance: typeof item.distance === 'number' && Number.isFinite(item.distance) ? item.distance : 0,
+      };
+    });
 }
 
 export function normalizeAnalysisResponse(raw: RawBackendResponse, originalText?: string): AnalysisResponse {
@@ -27,6 +47,7 @@ export function normalizeAnalysisResponse(raw: RawBackendResponse, originalText?
         censored_text: raw.fact_check.censored_text || originalText || '',
         neutralized_text: raw.fact_check.neutralized_text || originalText || '',
         subgraph_edges: Array.isArray(raw.fact_check.subgraph_edges) ? raw.fact_check.subgraph_edges : [],
+        sources: normalizeSources(raw.fact_check.sources ?? raw.sources),
       },
       original_text: originalText || raw.text || '',
     };
@@ -44,6 +65,7 @@ export function normalizeAnalysisResponse(raw: RawBackendResponse, originalText?
       censored_text: raw.censored_text || originalText || raw.text || '',
       neutralized_text: raw.neutralized_text || originalText || raw.text || '',
       subgraph_edges: Array.isArray(raw.subgraph_edges) ? raw.subgraph_edges : [],
+      sources: normalizeSources(raw.sources),
     },
     original_text: originalText || raw.text || '',
   };

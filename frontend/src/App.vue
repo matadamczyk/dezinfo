@@ -4,6 +4,7 @@ import Navbar from './components/Navbar.vue';
 import InputPanel from './components/InputPanel.vue';
 import VerdictCard from './components/VerdictCard.vue';
 import ToxicityCard from './components/ToxicityCard.vue';
+import SourcesCard from './components/SourcesCard.vue';
 import TextComparison from './components/TextComparison.vue';
 import SubgraphGraph from './components/SubgraphGraph.vue';
 import { analyzeText, checkBackendHealth } from './services/api';
@@ -125,6 +126,11 @@ function handleClear() {
             :isToxic="analysisResult.style.is_toxic"
           />
         </div>
+
+        <SourcesCard
+          :sources="analysisResult.fact_check.sources"
+          :verdict="analysisResult.fact_check.verdict"
+        />
 
         <TextComparison
           :originalText="analysisResult.original_text || currentText"

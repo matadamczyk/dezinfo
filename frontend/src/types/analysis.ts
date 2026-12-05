@@ -1,5 +1,15 @@
 export type VerdictType = 'Prawda' | 'Fałsz' | 'Manipulacja' | 'Brak danych' | string;
 
+export type SourceType = 'wikipedia' | 'demagog' | string;
+
+export interface SourceItem {
+  title: string;
+  url: string;
+  source_type: SourceType;
+  snippet: string;
+  distance: number;
+}
+
 export interface StyleAnalysis {
   sentiment: string;
   toxicity_score: number;
@@ -12,6 +22,7 @@ export interface FactCheckAnalysis {
   censored_text: string;
   neutralized_text: string;
   subgraph_edges: [string, string, string][];
+  sources: SourceItem[];
 }
 
 export interface AnalysisResponse {
@@ -30,8 +41,9 @@ export interface RawBackendResponse {
   censored_text?: string;
   neutralized_text?: string;
   subgraph_edges?: [string, string, string][];
+  sources?: Partial<SourceItem>[];
   style?: StyleAnalysis;
-  fact_check?: FactCheckAnalysis;
+  fact_check?: Omit<FactCheckAnalysis, 'sources'> & { sources?: Partial<SourceItem>[] };
 }
 
 export interface UseCase {

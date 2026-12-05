@@ -59,12 +59,21 @@ class StyleModel(BaseModel):
     is_toxic: bool
 
 
+class SourceModel(BaseModel):
+    title: str
+    url: str
+    source_type: str
+    snippet: str
+    distance: float
+
+
 class FactCheckModel(BaseModel):
     verdict: str
     explanation: str
     censored_text: str
     neutralized_text: str
     subgraph_edges: list[list[str]]
+    sources: list[SourceModel] = Field(default_factory=list)
 
 
 class AnalyzeResponse(BaseModel):
@@ -80,6 +89,7 @@ class AnalyzeResponse(BaseModel):
     censored_text: str | None = None
     neutralized_text: str | None = None
     subgraph_edges: list[list[str]] | None = None
+    sources: list[SourceModel] | None = None
 
 
 @app.get("/health")
@@ -95,6 +105,7 @@ def analyze_tweet(payload: AnalyzeRequest):
 
         raw_edges = rag_res.get("subgraph_edges", [])
         subgraph_edges = [list(edge) for edge in raw_edges]
+        sources = rag_res.get("sources", [])
 
         fact_check_data = {
             "verdict": rag_res["verdict"],
@@ -102,6 +113,7 @@ def analyze_tweet(payload: AnalyzeRequest):
             "censored_text": rag_res["censored_text"],
             "neutralized_text": rag_res["neutralized_text"],
             "subgraph_edges": subgraph_edges,
+            "sources": sources,
         }
 
         style_data = {
@@ -123,6 +135,7 @@ def analyze_tweet(payload: AnalyzeRequest):
             "censored_text": rag_res["censored_text"],
             "neutralized_text": rag_res["neutralized_text"],
             "subgraph_edges": subgraph_edges,
+            "sources": sources,
         }
     except Exception as exc:
         raise HTTPException(
