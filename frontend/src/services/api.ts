@@ -1,7 +1,7 @@
 import type { AnalysisResponse, RawBackendResponse, VerdictType } from '../types/analysis';
 import { generateCustomMockResponse } from '../mock/mockData';
 
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '';
 
 function normalizeVerdict(rawVerdict: string | undefined): VerdictType {
   if (!rawVerdict) return 'Brak danych';
@@ -97,6 +97,6 @@ export async function analyzeText(text: string, useMock: boolean): Promise<Analy
     if (error instanceof Error && error.message.includes('HTTP')) {
       throw error;
     }
-    throw new Error('Nie można połączyć się z backendem FastAPI (http://localhost:8000). Uruchom backend lub przełącz aplikację w tryb Mock (offline).');
+    throw new Error('Nie można połączyć się z backendem FastAPI. Uruchom backend lub przełącz aplikację w tryb Mock (offline).');
   }
 }

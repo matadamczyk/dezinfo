@@ -127,7 +127,7 @@ function getUseCaseIcon(id: string) {
       <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">
         <div class="text-xs text-[#646A61] flex items-center gap-2">
           <span class="inline-block w-2 h-2 rounded-full bg-[#3F5E2A]"></span>
-          <span>Analiza przez: <strong class="text-[#181A17]">{{ useMock ? 'Lokalny silnik symulacji (Mock)' : 'API FastAPI (http://localhost:8000)' }}</strong></span>
+          <span>Analiza przez: <strong class="text-[#181A17]">{{ useMock ? 'Lokalny silnik symulacji (Mock)' : 'API FastAPI' }}</strong></span>
         </div>
 
         <button

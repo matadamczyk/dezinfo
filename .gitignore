@@ -151,6 +151,7 @@ activemq-data/
 
 # Environments
 .env
+.env.local
 .envrc
 .venv
 env/
@@ -246,4 +247,8 @@ backend/models/**/*.pt
 backend/models/**/*.pth
 !backend/models/classifier_metrics.json
 
-
+# Runtime persistence (ChromaDB, SQLite history, NetworkX GraphML)
+data/chroma_db/
+data/history.db
+data/history.db-journal
+data/knowledge_graph.graphml
