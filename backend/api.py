@@ -107,7 +107,14 @@ class HistoryEntryModel(BaseModel):
 
 @app.get("/health")
 def health_check():
-    return {"status": "ok"}
+    from src.graph_rag import get_active_model_info
+
+    info = get_active_model_info()
+    return {
+        "status": "ok",
+        "model": info["model"],
+        "classifier": info["classifier"],
+    }
 
 
 @app.get("/api/history", response_model=list[HistoryEntryModel])

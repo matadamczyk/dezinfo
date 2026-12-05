@@ -8,13 +8,14 @@ const props = defineProps<{
   modelValue: string;
   isLoading: boolean;
   errorMessage: string | null;
-  useMock: boolean;
+  activeModel: string | null;
+  activeClassifier: string | null;
+  backendOnline: boolean | null;
 }>();
 
 const emit = defineEmits<{
   (e: 'update:modelValue', value: string): void;
   (e: 'submit'): void;
-  (e: 'enableMockAndSubmit'): void;
   (e: 'clear'): void;
 }>();
 
@@ -105,29 +106,30 @@ function getUseCaseIcon(id: string) {
         ></textarea>
       </div>
 
-      <div v-if="errorMessage" class="p-3.5 rounded-xl border border-[#FECACA] bg-[#FDF2F2] text-xs text-[#B91C1C] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div class="flex items-start gap-2.5">
-          <AlertCircle class="w-4 h-4 text-[#B91C1C] shrink-0 mt-0.5" />
-          <div>
-            <div class="font-semibold text-[#B91C1C]">Błąd komunikacji</div>
-            <div class="text-[#B91C1C]/90 leading-relaxed">{{ errorMessage }}</div>
-          </div>
+      <div v-if="errorMessage" class="p-3.5 rounded-xl border border-[#FECACA] bg-[#FDF2F2] text-xs text-[#B91C1C] flex items-start gap-2.5">
+        <AlertCircle class="w-4 h-4 text-[#B91C1C] shrink-0 mt-0.5" />
+        <div>
+          <div class="font-semibold text-[#B91C1C]">Błąd komunikacji</div>
+          <div class="text-[#B91C1C]/90 leading-relaxed">{{ errorMessage }}</div>
         </div>
-        <button
-          v-if="!useMock"
-          type="button"
-          @click="emit('enableMockAndSubmit')"
-          class="shrink-0 px-3 py-1.5 rounded-lg bg-[#3F5E2A] hover:bg-[#324B21] text-white font-semibold transition-colors flex items-center justify-center gap-1.5 text-xs shadow-xs"
-        >
-          <Sparkles class="w-3.5 h-3.5" />
-          Włącz tryb Mock i analizuj
-        </button>
       </div>
 
       <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">
         <div class="text-xs text-[#646A61] flex items-center gap-2">
-          <span class="inline-block w-2 h-2 rounded-full bg-[#3F5E2A]"></span>
-          <span>Analiza przez: <strong class="text-[#181A17]">{{ useMock ? 'Lokalny silnik symulacji (Mock)' : 'API FastAPI' }}</strong></span>
+          <span
+            class="inline-block w-2 h-2 rounded-full shrink-0"
+            :class="backendOnline === false ? 'bg-[#B91C1C]' : 'bg-[#3F5E2A]'"
+          ></span>
+          <span v-if="backendOnline === false" class="text-[#B91C1C] font-medium">
+            Brak połączenia z serwerem
+          </span>
+          <span v-else-if="activeModel" class="flex flex-wrap items-center gap-1.5">
+            <span>Model:</span>
+            <strong class="font-mono text-[#181A17]">{{ activeModel }}</strong>
+            <span v-if="activeClassifier" class="text-[#9CA3AF]">&middot;</span>
+            <span v-if="activeClassifier" class="text-[#646A61]">{{ activeClassifier }}</span>
+          </span>
+          <span v-else>Łączenie z modelem...</span>
         </div>
 
         <button

@@ -1,7 +1,12 @@
 import type { AnalysisResponse, HistoryEntry, RawBackendResponse, SourceItem, VerdictType } from '../types/analysis';
-import { generateCustomMockResponse } from '../mock/mockData';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '';
+
+export interface BackendHealth {
+  online: boolean;
+  model: string | null;
+  classifier: string | null;
+}
 
 function normalizeVerdict(rawVerdict: string | undefined): VerdictType {
   if (!rawVerdict) return 'Brak danych';
@@ -75,7 +80,7 @@ export function normalizeAnalysisResponse(raw: RawBackendResponse, originalText?
   };
 }
 
-export async function checkBackendHealth(): Promise<boolean> {
+export async function checkBackendHealth(): Promise<BackendHealth> {
   try {
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 2000);
@@ -84,23 +89,24 @@ export async function checkBackendHealth(): Promise<boolean> {
       signal: controller.signal,
     });
     clearTimeout(timeoutId);
-    return response.ok;
+    if (!response.ok) {
+      return { online: false, model: null, classifier: null };
+    }
+    const data = await response.json().catch(() => ({}));
+    return {
+      online: true,
+      model: typeof data.model === 'string' ? data.model : null,
+      classifier: typeof data.classifier === 'string' ? data.classifier : null,
+    };
   } catch {
-    return false;
+    return { online: false, model: null, classifier: null };
   }
 }
 
-export async function analyzeText(text: string, useMock: boolean): Promise<AnalysisResponse> {
+export async function analyzeText(text: string): Promise<AnalysisResponse> {
   const trimmed = text.trim();
   if (!trimmed) {
     throw new Error('Treść tekstu do analizy nie może być pusta.');
-  }
-
-  if (useMock) {
-    await new Promise((resolve) => setTimeout(resolve, 450));
-    const mock = generateCustomMockResponse(trimmed);
-    mock.original_text = trimmed;
-    return mock;
   }
 
   try {
@@ -123,7 +129,7 @@ export async function analyzeText(text: string, useMock: boolean): Promise<Analy
     if (error instanceof Error && error.message.includes('HTTP')) {
       throw error;
     }
-    throw new Error('Nie można połączyć się z backendem FastAPI. Uruchom backend lub przełącz aplikację w tryb Mock (offline).');
+    throw new Error('Nie można połączyć się z backendem. Sprawdź, czy serwer jest uruchomiony.');
   }
 }
 

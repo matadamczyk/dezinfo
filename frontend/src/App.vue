@@ -19,8 +19,9 @@ const currentText = ref<string>(POLISH_POLITICAL_USE_CASES[0].text);
 const analysisResult = ref<AnalysisResponse | null>(null);
 const isLoading = ref<boolean>(false);
 const errorMessage = ref<string | null>(null);
-const useMock = ref<boolean>(false);
 const backendOnline = ref<boolean | null>(null);
+const activeModel = ref<string | null>(null);
+const activeClassifier = ref<string | null>(null);
 
 const historyOpen = ref<boolean>(false);
 const historyItems = ref<HistoryEntry[]>([]);
@@ -41,12 +42,11 @@ async function loadHistory() {
 }
 
 async function refreshBackendStatus() {
-  const isUp = await checkBackendHealth();
-  backendOnline.value = isUp;
-  if (!isUp && !analysisResult.value) {
-    useMock.value = true;
-  }
-  if (isUp) {
+  const health = await checkBackendHealth();
+  backendOnline.value = health.online;
+  activeModel.value = health.model;
+  activeClassifier.value = health.classifier;
+  if (health.online) {
     await loadHistory();
   }
 }
@@ -62,12 +62,10 @@ async function runAnalysis() {
   errorMessage.value = null;
 
   try {
-    const result = await analyzeText(currentText.value, useMock.value);
+    const result = await analyzeText(currentText.value);
     analysisResult.value = result;
-    if (!useMock.value) {
-      backendOnline.value = true;
-      await loadHistory();
-    }
+    backendOnline.value = true;
+    await loadHistory();
   } catch (err: unknown) {
     analysisResult.value = null;
     if (err instanceof Error) {
@@ -120,12 +118,6 @@ function handlePrintReport() {
   printReport();
 }
 
-async function handleEnableMockAndSubmit() {
-  useMock.value = true;
-  errorMessage.value = null;
-  await runAnalysis();
-}
-
 function handleReset() {
   currentText.value = '';
   analysisResult.value = null;
@@ -141,7 +133,6 @@ function handleClear() {
 <template>
   <div class="min-h-screen bg-[#F6F7F4] text-[#181A17] flex flex-col font-sans selection:bg-[#EDF2E7] selection:text-[#3F5E2A]">
     <Navbar
-      v-model:useMock="useMock"
       :backendOnline="backendOnline"
       :historyCount="historyItems.length"
       @reset="handleReset"
@@ -169,9 +160,10 @@ function handleClear() {
           v-model="currentText"
           :isLoading="isLoading"
           :errorMessage="errorMessage"
-          :useMock="useMock"
+          :activeModel="activeModel"
+          :activeClassifier="activeClassifier"
+          :backendOnline="backendOnline"
           @submit="runAnalysis"
-          @enableMockAndSubmit="handleEnableMockAndSubmit"
           @clear="handleClear"
         />
       </div>

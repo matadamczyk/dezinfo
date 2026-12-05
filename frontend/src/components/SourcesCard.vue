@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { BookOpen, ExternalLink, FileSearch, ShieldCheck, Globe } from 'lucide-vue-next';
+import { BookOpen, FileSearch, ShieldCheck, Globe } from 'lucide-vue-next';
 import type { SourceItem, VerdictType } from '../types/analysis';
 
 const props = defineProps<{
@@ -104,15 +104,9 @@ function formatHostname(url: string): string {
             </span>
           </div>
 
-          <a
-            :href="source.url"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex items-start justify-between gap-2 text-sm font-semibold text-[#181A17] group-hover:text-[#3F5E2A] transition-colors leading-snug"
-          >
-            <span>{{ source.title }}</span>
-            <ExternalLink class="w-4 h-4 shrink-0 mt-0.5 text-[#646A61] group-hover:text-[#3F5E2A] transition-colors" />
-          </a>
+          <h4 class="text-sm font-semibold text-[#181A17] leading-snug">
+            {{ source.title }}
+          </h4>
 
           <p v-if="source.snippet" class="text-xs text-[#4B5149] leading-relaxed">
             {{ source.snippet }}

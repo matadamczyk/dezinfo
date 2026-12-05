@@ -315,9 +315,28 @@ def normalize_verdict_string(raw_verdict: str) -> str:
     return "NIEZWERYFIKOWANE"
 
 
+_last_resolved_model: str | None = None
+
+
+def get_active_model_info() -> dict[str, str]:
+    api_key = os.getenv("API_KEY") or os.getenv("OPENAI_API_KEY")
+    if not api_key:
+        return {
+            "model": "Fallback (heurystyka lokalna)",
+            "classifier": "HerBERT",
+        }
+    model_name = os.getenv("LLM_MODEL") or _last_resolved_model or "qwen/qwen3.8-27b"
+    return {
+        "model": model_name,
+        "classifier": "HerBERT",
+    }
+
+
 def resolve_model_name(client: OpenAI, default_model: str) -> str:
+    global _last_resolved_model
     configured = os.getenv("LLM_MODEL")
     if configured:
+        _last_resolved_model = configured
         return configured
     try:
         models_response = client.models.list()
@@ -325,9 +344,11 @@ def resolve_model_name(client: OpenAI, default_model: str) -> str:
         for candidate in ["qwen", "gemma", "llama", "mistral", "bielik"]:
             for mid in model_ids:
                 if candidate in mid.lower():
+                    _last_resolved_model = mid
                     return mid
     except Exception:
         pass
+    _last_resolved_model = default_model
     return default_model
 
 

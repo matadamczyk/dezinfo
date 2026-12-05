@@ -1,15 +1,13 @@
 <script setup lang="ts">
-import { Zap, History } from 'lucide-vue-next';
+import { History } from 'lucide-vue-next';
 import BrandLogo from './BrandLogo.vue';
 
 defineProps<{
-  useMock: boolean;
   backendOnline: boolean | null;
   historyCount: number;
 }>();
 
 const emit = defineEmits<{
-  (e: 'update:useMock', value: boolean): void;
   (e: 'reset'): void;
   (e: 'openHistory'): void;
 }>();
@@ -44,22 +42,6 @@ const emit = defineEmits<{
             Sprawdzanie...
           </span>
         </div>
-
-        <label class="flex items-center gap-2 cursor-pointer bg-white border border-[#E6E8E2] hover:border-[#D1D5DB] px-3 py-1.5 rounded-full transition-all shadow-xs">
-          <div class="relative inline-flex items-center">
-            <input
-              type="checkbox"
-              :checked="useMock"
-              @change="emit('update:useMock', ($event.target as HTMLInputElement).checked)"
-              class="sr-only peer"
-            />
-            <div class="w-8 h-4.5 bg-[#E6E8E2] peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-3.5 after:w-3.5 after:transition-all peer-checked:bg-[#3F5E2A]"></div>
-          </div>
-          <div class="flex items-center gap-1.5 text-xs select-none">
-            <Zap class="w-3.5 h-3.5" :class="useMock ? 'text-[#3F5E2A]' : 'text-[#646A61]'" />
-            <span :class="useMock ? 'text-[#3F5E2A] font-semibold' : 'text-[#646A61]'">Tryb Mock (offline)</span>
-          </div>
-        </label>
 
         <button
           type="button"

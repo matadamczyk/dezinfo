@@ -121,9 +121,9 @@ function formatDate(iso: string): string {
           >
             <AlertCircle class="w-4 h-4 shrink-0 mt-0.5" />
             <div>
-              <p class="font-semibold">Backend FastAPI jest offline</p>
+              <p class="font-semibold">Backend jest offline</p>
               <p class="mt-0.5 leading-relaxed">
-                Trwała historia w SQLite wymaga uruchomionego backendu. Analizy wykonywane w trybie Mock nie zapisują się w bazie.
+                Trwała historia w SQLite wymaga uruchomionego serwera backendu.
               </p>
             </div>
           </div>
