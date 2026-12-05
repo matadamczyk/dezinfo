@@ -51,7 +51,7 @@ export function buildMarkdownReport(analysis: AnalysisResponse, fallbackText = '
   const generatedAt = formatTimestamp(analysis.created_at);
 
   const lines: string[] = [
-    '# Raport analizy dezinformacji i toksyczności — Dezinfo Guard',
+    '# Raport analizy dezinformacji i toksyczności — dezinfo',
     '',
     `- **Data analizy:** ${generatedAt}`,
     ...(analysis.history_id ? [`- **ID w historii:** #${analysis.history_id}`] : []),
@@ -116,7 +116,7 @@ export function buildMarkdownReport(analysis: AnalysisResponse, fallbackText = '
   lines.push(
     '',
     '---',
-    '_Wygenerowano przez Dezinfo Guard (WSEI NLP — Hybrid GraphRAG + HerBERT)_',
+    '_Wygenerowano przez dezinfo (WSEI NLP — Hybrid GraphRAG + HerBERT)_',
     ''
   );
 
