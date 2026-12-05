@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { Shield, Sparkles, Zap, History } from 'lucide-vue-next';
+import { Zap, History } from 'lucide-vue-next';
+import BrandLogo from './BrandLogo.vue';
 
 defineProps<{
   useMock: boolean;
@@ -18,16 +19,10 @@ const emit = defineEmits<{
   <header class="border-b border-[#E6E8E2] bg-white/95 backdrop-blur-sm sticky top-0 z-40 no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <div class="h-9 w-9 rounded-xl bg-[#EDF2E7] text-[#3F5E2A] border border-[#DCE5D5] flex items-center justify-center">
-          <Shield class="w-5 h-5" />
-        </div>
+        <BrandLogo sizeClass="w-10 h-10" />
         <div>
           <div class="flex items-center gap-2">
-            <span class="text-base sm:text-lg font-bold tracking-tight text-[#181A17]">Dezinfo Guard</span>
-            <span class="px-2 py-0.5 text-xs font-semibold rounded-full bg-[#EDF2E7] text-[#3F5E2A] border border-[#DCE5D5] flex items-center gap-1">
-              <Sparkles class="w-3 h-3 text-[#3F5E2A]" />
-              Hybrid GraphRAG
-            </span>
+            <span class="text-base sm:text-lg font-bold tracking-tight text-[#181A17]">dezinfo</span>
           </div>
           <p class="text-xs text-[#646A61] hidden sm:block">Detekcja dezinformacji, mowy nienawiści i fact-checking wpisów politycznych</p>
         </div>

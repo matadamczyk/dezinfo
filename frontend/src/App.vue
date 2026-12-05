@@ -8,11 +8,12 @@ import SourcesCard from './components/SourcesCard.vue';
 import TextComparison from './components/TextComparison.vue';
 import SubgraphGraph from './components/SubgraphGraph.vue';
 import HistoryDrawer from './components/HistoryDrawer.vue';
+import BrandLogo from './components/BrandLogo.vue';
 import { analyzeText, checkBackendHealth, fetchHistory, deleteHistoryItem } from './services/api';
 import { downloadMarkdownReport, printReport } from './utils/exportReport';
 import { POLISH_POLITICAL_USE_CASES } from './mock/mockData';
 import type { AnalysisResponse, HistoryEntry } from './types/analysis';
-import { Shield, Sparkles, ArrowDown, Download, Printer } from 'lucide-vue-next';
+import { Sparkles, ArrowDown, Download, Printer } from 'lucide-vue-next';
 
 const currentText = ref<string>(POLISH_POLITICAL_USE_CASES[0].text);
 const analysisResult = ref<AnalysisResponse | null>(null);
@@ -177,7 +178,7 @@ function handleClear() {
 
       <div v-if="analysisResult" class="space-y-6 animate-in fade-in duration-500">
         <div class="print-only pb-3 border-b border-[#E6E8E2]">
-          <h1 class="text-xl font-bold text-[#181A17]">Raport analizy — Dezinfo Guard (Hybrid GraphRAG)</h1>
+          <h1 class="text-xl font-bold text-[#181A17]">Raport analizy — dezinfo</h1>
           <p class="text-xs text-[#646A61] mt-1">
             Data wygenerowania: {{ new Date(analysisResult.created_at || Date.now()).toLocaleString('pl-PL') }}
           </p>
@@ -260,17 +261,12 @@ function handleClear() {
       @refresh="loadHistory"
     />
 
-    <footer class="mt-auto border-t border-[#E6E8E2] bg-white py-6 text-center text-xs text-[#646A61] no-print">
-      <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <div class="flex items-center gap-2 text-[#646A61]">
-          <Shield class="w-4 h-4 text-[#3F5E2A]" />
-          <span class="font-semibold text-[#181A17]">Dezinfo Guard</span>
-          <span>&mdash; WSEI NLP / Hybrid GraphRAG Disinformation Project</span>
-        </div>
-        <div class="flex items-center gap-4 text-[#646A61]">
-          <span>Vue 3 + TypeScript + Tailwind CSS</span>
-          <span>FastAPI Backend</span>
-        </div>
+    <footer class="mt-auto border-t border-[#E6E8E2] bg-white/80 py-4 text-xs text-[#646A61] no-print">
+      <div class="max-w-7xl mx-auto px-4 flex items-center justify-center gap-2">
+        <BrandLogo sizeClass="w-5 h-5" />
+        <span class="font-semibold text-[#181A17]">dezinfo</span>
+        <span class="text-[#9CA3AF]">&middot;</span>
+        <span>&copy; {{ new Date().getFullYear() }}</span>
       </div>
     </footer>
   </div>
