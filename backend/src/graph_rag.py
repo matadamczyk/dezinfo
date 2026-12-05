@@ -435,6 +435,75 @@ def deterministic_fallback(
     }
 
 
+def _truncate_snippet(text: str, max_len: int = 220) -> str:
+    cleaned = " ".join((text or "").split())
+    if len(cleaned) <= max_len:
+        return cleaned
+    return cleaned[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+
+
+def extract_sources(
+    top_metas: list[dict],
+    top_distances: list[float],
+    verdict: str,
+    max_distance: float = 13.5,
+    max_sources: int = 4,
+) -> list[dict[str, Any]]:
+    if not top_metas or verdict == "NIEZWERYFIKOWANE":
+        return []
+
+    def _build_entry(meta: dict, dist: float) -> dict[str, Any] | None:
+        url = str(meta.get("url", "") or "").strip()
+        if not url or not (url.startswith("http://") or url.startswith("https://")):
+            return None
+        raw_source = str(meta.get("source", "") or "").strip().lower()
+        if raw_source in {"wiki", "wikipedia"}:
+            source_type = "wikipedia"
+        elif raw_source == "demagog":
+            source_type = "demagog"
+        else:
+            source_type = raw_source or "unknown"
+
+        raw_title = str(meta.get("title", "") or meta.get("author", "") or "").strip()
+        summary = str(meta.get("summary", "") or "").strip()
+        if source_type == "demagog":
+            title = f"Weryfikacja wypowiedzi: {raw_title}" if raw_title else "Raport Demagog"
+        else:
+            title = raw_title or "Artykuł Wikipedia"
+
+        return {
+            "title": title,
+            "url": url,
+            "source_type": source_type,
+            "snippet": _truncate_snippet(summary),
+            "distance": round(float(dist), 4),
+        }
+
+    sources: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+
+    for idx, meta in enumerate(top_metas):
+        dist = top_distances[idx] if idx < len(top_distances) else 999.0
+        if dist > max_distance:
+            continue
+        entry = _build_entry(meta, dist)
+        if entry and entry["url"] not in seen_urls:
+            seen_urls.add(entry["url"])
+            sources.append(entry)
+            if len(sources) >= max_sources:
+                break
+
+    if not sources:
+        for idx, meta in enumerate(top_metas):
+            dist = top_distances[idx] if idx < len(top_distances) else 999.0
+            entry = _build_entry(meta, dist)
+            if entry:
+                sources.append(entry)
+                break
+
+    return sources
+
+
 def verify_and_rewrite(text: str) -> dict:
     cleaned_input = text.strip()
     if not cleaned_input:
@@ -444,6 +513,7 @@ def verify_and_rewrite(text: str) -> dict:
             "censored_text": "",
             "neutralized_text": "",
             "subgraph_edges": [],
+            "sources": [],
         }
 
     if INJECTION_PATTERN.search(cleaned_input):
@@ -454,6 +524,7 @@ def verify_and_rewrite(text: str) -> dict:
             "censored_text": censored,
             "neutralized_text": "Próba wstrzyknięcia złośliwych poleceń do promptu została zablokowana przez system bezpieczeństwa.",
             "subgraph_edges": [("Wpis_Analizowany", "narusza_regułę", "Prompt_Injection_Guardrail")],
+            "sources": [],
         }
 
     graph, collection, embedding_model, _, _ = get_knowledge_base()
@@ -469,19 +540,23 @@ def verify_and_rewrite(text: str) -> dict:
 
     slm_result = call_slm(cleaned_input, retrieved_docs, subgraph_edges)
     if slm_result is not None:
+        sources = extract_sources(retrieved_metas, retrieved_dists, slm_result["verdict"])
         return {
             "verdict": slm_result["verdict"],
             "explanation": slm_result["explanation"],
             "censored_text": slm_result["censored_text"],
             "neutralized_text": slm_result["neutralized_text"],
             "subgraph_edges": subgraph_edges,
+            "sources": sources,
         }
 
     fallback_result = deterministic_fallback(cleaned_input, retrieved_metas, retrieved_dists)
+    sources = extract_sources(retrieved_metas, retrieved_dists, fallback_result["verdict"])
     return {
         "verdict": fallback_result["verdict"],
         "explanation": fallback_result["explanation"],
         "censored_text": fallback_result["censored_text"],
         "neutralized_text": fallback_result["neutralized_text"],
         "subgraph_edges": subgraph_edges,
+        "sources": sources,
     }
