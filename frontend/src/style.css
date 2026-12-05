@@ -17,3 +17,21 @@ body {
   background-color: #F6F7F4;
   color: #181A17;
 }
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}

@@ -1,19 +1,21 @@
 <script setup lang="ts">
-import { Shield, Sparkles, Zap } from 'lucide-vue-next';
+import { Shield, Sparkles, Zap, History } from 'lucide-vue-next';
 
 defineProps<{
   useMock: boolean;
   backendOnline: boolean | null;
+  historyCount: number;
 }>();
 
 const emit = defineEmits<{
   (e: 'update:useMock', value: boolean): void;
   (e: 'reset'): void;
+  (e: 'openHistory'): void;
 }>();
 </script>
 
 <template>
-  <header class="border-b border-[#E6E8E2] bg-white/95 backdrop-blur-sm sticky top-0 z-50">
+  <header class="border-b border-[#E6E8E2] bg-white/95 backdrop-blur-sm sticky top-0 z-40 no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <div class="flex items-center gap-3">
         <div class="h-9 w-9 rounded-xl bg-[#EDF2E7] text-[#3F5E2A] border border-[#DCE5D5] flex items-center justify-center">
@@ -63,6 +65,22 @@ const emit = defineEmits<{
             <span :class="useMock ? 'text-[#3F5E2A] font-semibold' : 'text-[#646A61]'">Tryb Mock (offline)</span>
           </div>
         </label>
+
+        <button
+          type="button"
+          @click="emit('openHistory')"
+          class="inline-flex items-center gap-1.5 text-xs text-[#181A17] hover:text-[#3F5E2A] px-3 py-1.5 rounded-full border border-[#E6E8E2] bg-white hover:bg-[#EDF2E7]/60 hover:border-[#DCE5D5] transition-colors font-medium shadow-xs"
+          title="Otwórz historię zapisanych analiz"
+        >
+          <History class="w-3.5 h-3.5 text-[#3F5E2A]" />
+          <span>Historia</span>
+          <span
+            v-if="historyCount > 0"
+            class="px-1.5 py-0.2 rounded-full text-[10px] font-semibold bg-[#EDF2E7] text-[#3F5E2A]"
+          >
+            {{ historyCount }}
+          </span>
+        </button>
 
         <button
           @click="emit('reset')"

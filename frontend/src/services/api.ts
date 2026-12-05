@@ -1,4 +1,4 @@
-import type { AnalysisResponse, RawBackendResponse, SourceItem, VerdictType } from '../types/analysis';
+import type { AnalysisResponse, HistoryEntry, RawBackendResponse, SourceItem, VerdictType } from '../types/analysis';
 import { generateCustomMockResponse } from '../mock/mockData';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '';
@@ -49,7 +49,9 @@ export function normalizeAnalysisResponse(raw: RawBackendResponse, originalText?
         subgraph_edges: Array.isArray(raw.fact_check.subgraph_edges) ? raw.fact_check.subgraph_edges : [],
         sources: normalizeSources(raw.fact_check.sources ?? raw.sources),
       },
-      original_text: originalText || raw.text || '',
+      original_text: originalText || raw.original_text || raw.text || '',
+      history_id: raw.history_id,
+      created_at: raw.created_at,
     };
   }
 
@@ -67,7 +69,9 @@ export function normalizeAnalysisResponse(raw: RawBackendResponse, originalText?
       subgraph_edges: Array.isArray(raw.subgraph_edges) ? raw.subgraph_edges : [],
       sources: normalizeSources(raw.sources),
     },
-    original_text: originalText || raw.text || '',
+    original_text: originalText || raw.original_text || raw.text || '',
+    history_id: raw.history_id,
+    created_at: raw.created_at,
   };
 }
 
@@ -120,5 +124,49 @@ export async function analyzeText(text: string, useMock: boolean): Promise<Analy
       throw error;
     }
     throw new Error('Nie można połączyć się z backendem FastAPI. Uruchom backend lub przełącz aplikację w tryb Mock (offline).');
+  }
+}
+
+interface RawHistoryEntry {
+  id: number;
+  created_at: string;
+  original_text: string;
+  verdict: string;
+  toxicity_score: number;
+  is_toxic: boolean;
+  response: RawBackendResponse;
+}
+
+export async function fetchHistory(limit = 30): Promise<HistoryEntry[]> {
+  const response = await fetch(`${API_BASE_URL}/api/history?limit=${encodeURIComponent(limit)}`, {
+    method: 'GET',
+  });
+  if (!response.ok) {
+    const errorText = await response.text().catch(() => '');
+    throw new Error(`Nie udało się pobrać historii analiz (HTTP ${response.status}): ${errorText || response.statusText}`);
+  }
+  const rows: RawHistoryEntry[] = await response.json();
+  return rows.map((row) => ({
+    id: row.id,
+    created_at: row.created_at,
+    original_text: row.original_text,
+    verdict: normalizeVerdict(row.verdict),
+    toxicity_score: typeof row.toxicity_score === 'number' ? row.toxicity_score : 0,
+    is_toxic: Boolean(row.is_toxic),
+    response: {
+      ...normalizeAnalysisResponse(row.response, row.original_text),
+      history_id: row.id,
+      created_at: row.created_at,
+    },
+  }));
+}
+
+export async function deleteHistoryItem(id: number): Promise<void> {
+  const response = await fetch(`${API_BASE_URL}/api/history/${encodeURIComponent(id)}`, {
+    method: 'DELETE',
+  });
+  if (!response.ok) {
+    const errorText = await response.text().catch(() => '');
+    throw new Error(`Nie udało się usunąć wpisu historii (HTTP ${response.status}): ${errorText || response.statusText}`);
   }
 }

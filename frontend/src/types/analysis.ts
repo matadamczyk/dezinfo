@@ -29,10 +29,13 @@ export interface AnalysisResponse {
   style: StyleAnalysis;
   fact_check: FactCheckAnalysis;
   original_text?: string;
+  history_id?: number;
+  created_at?: string;
 }
 
 export interface RawBackendResponse {
   text?: string;
+  original_text?: string;
   sentiment?: string;
   toxicity_score?: number;
   is_toxic?: boolean;
@@ -44,6 +47,18 @@ export interface RawBackendResponse {
   sources?: Partial<SourceItem>[];
   style?: StyleAnalysis;
   fact_check?: Omit<FactCheckAnalysis, 'sources'> & { sources?: Partial<SourceItem>[] };
+  history_id?: number;
+  created_at?: string;
+}
+
+export interface HistoryEntry {
+  id: number;
+  created_at: string;
+  original_text: string;
+  verdict: VerdictType;
+  toxicity_score: number;
+  is_toxic: boolean;
+  response: AnalysisResponse;
 }
 
 export interface UseCase {
